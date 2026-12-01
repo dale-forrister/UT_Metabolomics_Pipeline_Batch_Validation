@@ -1,0 +1,3 @@
+"label","batch_file","output_dir","dup_rt_tol","dup_mode","dup_mz_ppm","dup_mz_abs","dup_step"
+"sweep8b_duplicates_off","batches/sweep8b_duplicates_off.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep8b_duplicates/sweep8b_duplicates_off",0.1,"NEW AVERAGE",5,0.001,"off"
+"sweep8b_duplicates_single_rt0p05","batches/sweep8b_duplicates_single_rt0p05.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep8b_duplicates/sweep8b_duplicates_single_rt0p05",0.05,"SINGLE FEATURE",5,0.001,"on"

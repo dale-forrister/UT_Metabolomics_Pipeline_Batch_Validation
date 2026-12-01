@@ -1,0 +1,124 @@
+compound,cocktail,feature_type,ion,mz,rt,offset,pct_injections,mean_height,note,keep,Reasoning,in_library,library_match_pct,expect_annotation
+Raffinose,S1,main ion,[M+Na]+,527.15826,0.699,0,100,50200000,,TRUE,,TRUE,42,TRUE
+Raffinose,S1,[M+H]+,[M+H]+,505.17631,0.699,0,68,717000,,TRUE,,TRUE,100,TRUE
+Raffinose,S1,adduct,[M+K]+,543.13219,0.699,0,92,4320000,,TRUE,,TRUE,0,FALSE
+Raffinose,S1,adduct,[M-H2O+H]+,487.16575,0.699,0,55,731000,,TRUE,,TRUE,0,FALSE
+Raffinose,S1,adduct,[M+Ca]2+,272.06526,0.699,0,100,6810000,,TRUE,,TRUE,59,TRUE
+Raffinose,S1,adduct,[M+NH4]+,522.20286,0.699,0,93,4920000,,TRUE,,TRUE,0,FALSE
+Raffinose,S1,adduct,[2M+Na]+,1031.32729,0.699,0,61,1560000,,TRUE,,TRUE,60,TRUE
+Methionine,S1,main ion,[M+H]+,150.05833,0.744,0,100,8.80E+07,,TRUE,,TRUE,71,TRUE
+Methionine,S1,adduct,[M+Na]+,172.04027,0.744,0,78,983000,,TRUE,,TRUE,0,FALSE
+Methionine,S1,adduct,[M-H+2Na]+,194.02221,0.744,0,65,422000,,TRUE,,TRUE,0,FALSE
+Methionine,S1,secondary peak,[M+H]+,150.05833,0.84,0.101,20,40600000,,FALSE,Yes this is not resolved,,,
+Citric_acid,S2,main ion,[M+Na]+,215.01622,0.864,0,70,45700000,,TRUE,,TRUE,0,FALSE
+Citric_acid,S2,[M+H]+,[M+H]+,193.03428,0.864,0,48,2370000,,TRUE,,TRUE,81,TRUE
+Citric_acid,S2,adduct,[M+NH4]+,210.06083,0.864,0,56,5200000,,TRUE,,TRUE,49,TRUE
+Citric_acid,S2,adduct,[2M+Na]+,407.04323,0.864,0,29,615000,,TRUE,,TRUE,92,TRUE
+Citric_acid,S2,adduct,[M-H2O+H]+,175.02371,0.864,0,63,1260000,,TRUE,,TRUE,100,TRUE
+Citric_acid,S2,adduct,[M-3H2O+H]+,139.00259,0.864,0,42,1840000,,TRUE,,TRUE,97,TRUE
+Citric_acid,S2,adduct,[M-H+2Na]+,236.99817,0.864,0,49,1570000,,TRUE,,TRUE,0,FALSE
+Citric_acid,S2,secondary peak,[M+Na]+,215.01622,0.766,-0.134,25,18900000,,FALSE,Update this to be false. Its fronting and not a resolved peak. It also has RT drift so it makes it look extra big but the main peak is single,,,
+Citric_acid,S2,secondary peak,[M+Na]+,215.01622,0.859,0.121,20,45100000,,FALSE,,,,
+Gallic_acid,S2,main ion,[M-H2O+H]+,153.01824,1.151,0,69,1560000,,TRUE,,TRUE,95,TRUE
+Gallic_acid,S2,[M+H]+,[M+H]+,171.0288,1.151,0,36,8680000,,TRUE,,TRUE,29,TRUE
+Gallic_acid,S2,secondary peak,[M-H2O+H]+,153.01824,0.991,-0.169,56,742000,,FALSE,Change this to false. It's peak fronting,,,
+Gallic_acid,S2,secondary peak,[M-H2O+H]+,153.01824,1.506,0.348,76,913000,,TRUE,"Keep this, it looks like a second isotope peak",,,
+Phenylalanine,S2,main ion,[M+H]+,166.08625,1.633,0,97,2.78E+08,,TRUE,,TRUE,97,TRUE
+Phenylalanine,S2,adduct,[M+Na]+,188.0682,1.633,0,83,4690000,,TRUE,,TRUE,0,FALSE
+Phenylalanine,S2,adduct,[M-H+2Na]+,210.05014,1.633,0,75,1050000,,TRUE,,TRUE,0,FALSE
+Phenylalanine,S2,adduct,[M-H2O+H]+,148.07569,1.633,0,53,388000,,TRUE,,TRUE,0,FALSE
+Phenylalanine,S2,adduct,[2M+H]+,331.16523,1.633,0,14,291000,,TRUE,,TRUE,0,FALSE
+Phenylalanine,S2,secondary peak,[M+H]+,166.08625,1.43,-0.192,66,2.28E+08,,FALSE,Update this to be false. It's fronting ,,,
+L_Tryptophan,S1,main ion,[M+H]+,205.09715,2.858,0,95,1.41E+08,,TRUE,,TRUE,100,TRUE
+L_Tryptophan,S1,adduct,[M+Na]+,227.0791,2.858,0,90,12500000,,TRUE,,TRUE,0,FALSE
+L_Tryptophan,S1,adduct,[2M+H]+,409.18703,2.858,0,40,2790000,,TRUE,,TRUE,0,FALSE
+L_Tryptophan,S1,adduct,[M-H+2Na]+,249.06104,2.858,0,84,1780000,,TRUE,,TRUE,0,FALSE
+L_Tryptophan,S1,secondary peak,[M+H]+,205.09715,2.477,-0.354,62,70400000,,FALSE,"This is challenging. It should be false, but its close to being a first peak. If it is false the triptiphan peak lasts a very long time. ",,,
+Caffeine,S2,main ion,[M+H]+,195.08765,5.225,0,99,4.83E+08,,TRUE,,TRUE,86,TRUE
+Caffeine,S2,adduct,[M-4H2O+H]+,123.04539,5.225,0,25,171000,,TRUE,,TRUE,0,FALSE
+p_coumaric_acid,S1,main ion,[M-H2O+H]+,147.04406,5.807,0,95,40900000,,TRUE,,TRUE,59,TRUE
+p_coumaric_acid,S1,[M+H]+,[M+H]+,165.05462,5.807,0,94,18800000,,TRUE,,TRUE,57,TRUE
+p_coumaric_acid,S1,adduct,[M-e]+,164.0468,5.807,0,44,273000,,TRUE,,TRUE,0,FALSE
+p_coumaric_acid,S1,secondary peak,[M-H2O+H]+,147.04406,6.04,0.227,67,10700000,is standard 3_Coumaric_acid: must not be mixed,TRUE,Keep all they are clearly resolved peaks,,,
+p_coumaric_acid,S1,secondary peak,[M-H2O+H]+,147.04406,6.392,0.58,78,10400000,,TRUE,Keep all they are clearly resolved peaks,,,
+p_coumaric_acid,S1,secondary peak,[M-H2O+H]+,147.04406,6.578,0.763,27,349000,,TRUE,Keep all they are clearly resolved peaks,,,
+Dihydroxycoumarin,S2,main ion,[M+H]+,179.03388,5.916,0,98,5.00E+08,,TRUE,,TRUE,93,TRUE
+Dihydroxycoumarin,S2,adduct,[2M+Na]+,379.04244,5.916,0,82,7920000,,TRUE,,TRUE,2,FALSE
+Dihydroxycoumarin,S2,adduct,[2M+H]+,357.06049,5.916,0,42,615000,,TRUE,,TRUE,0,FALSE
+Dihydroxycoumarin,S2,secondary peak,[M+H]+,179.03388,5.218,-0.724,29,3030000,,TRUE,,,,
+Dihydroxycoumarin,S2,secondary peak,[M+H]+,179.03388,6.468,0.596,48,27500000,,TRUE,Keep all they are clearly resolved peaks,,,
+3_Coumaric_acid,S1,main ion,[M-H2O+H]+,147.04406,6.041,0,84,12600000,,TRUE,Keep all they are clearly resolved peaks,TRUE,44,TRUE
+3_Coumaric_acid,S1,[M+H]+,[M+H]+,165.05462,6.041,0,60,6140000,,TRUE,,TRUE,69,TRUE
+3_Coumaric_acid,S1,secondary peak,[M-H2O+H]+,147.04406,5.811,-0.227,75,47200000,is standard p_coumaric_acid: must not be mixed,TRUE,Keep all they are clearly resolved peaks,,,
+3_Coumaric_acid,S1,secondary peak,[M-H2O+H]+,147.04406,6.392,0.353,77,10300000,,TRUE,Keep all they are clearly resolved peaks,,,
+3_Coumaric_acid,S1,secondary peak,[M-H2O+H]+,147.04406,6.578,0.54,28,3890000,,TRUE,Keep all they are clearly resolved peaks,,,
+Gibberellic_acid,S2,main ion,[M+Na]+,369.13086,6.34,0,100,1.47E+08,,TRUE,,TRUE,0,FALSE
+Gibberellic_acid,S2,[M+H]+,[M+H]+,347.14892,6.34,0,84,3630000,,TRUE,,TRUE,100,TRUE
+Gibberellic_acid,S2,adduct,[M-H2O+H]+,329.13835,6.34,0,99,1.23E+08,,TRUE,,TRUE,83,TRUE
+Gibberellic_acid,S2,adduct,[2M+Na]+,715.2725,6.34,0,70,17100000,,TRUE,,TRUE,27,TRUE
+Gibberellic_acid,S2,adduct,[M+NH4]+,364.17546,6.34,0,99,8.80E+07,,TRUE,,TRUE,88,TRUE
+Gibberellic_acid,S2,adduct,[M-H2O+Na]+,351.12029,6.34,0,28,1550000,,TRUE,,TRUE,0,FALSE
+Gibberellic_acid,S2,secondary peak,[M+Na]+,369.13086,5.526,-0.81,77,13800000,,TRUE,Keep all they are clearly resolved peaks,,,
+Gibberellic_acid,S2,secondary peak,[M+Na]+,369.13086,5.912,-0.416,67,11500000,,TRUE,Keep all they are clearly resolved peaks,,,
+Gibberellic_acid,S2,secondary peak,[M+Na]+,369.13086,6.767,0.434,42,6070000,,TRUE,Keep all they are clearly resolved peaks,,,
+Gibberellic_acid,S2,secondary peak,[M+Na]+,369.13086,6.99,0.658,32,1330000,,TRUE,Keep all they are clearly resolved peaks,,,
+Indole_3_acetic_acid,S1,main ion,[M+H]+,176.0706,6.595,0,100,5.20E+07,,TRUE,,TRUE,74,TRUE
+Indole_3_acetic_acid,S1,adduct,[M+Na]+,198.05255,6.595,0,100,12200000,,TRUE,,TRUE,0,FALSE
+Indole_3_acetic_acid,S1,adduct,[2M+H]+,351.13393,6.595,0,44,8930000,,TRUE,,TRUE,95,TRUE
+Indole_3_acetic_acid,S1,adduct,[M-H+2Na]+,220.03449,6.595,0,96,2030000,,TRUE,,TRUE,0,FALSE
+Indole_3_acetic_acid,S1,adduct,[M-e]+,175.06278,6.595,0,75,436000,,TRUE,,TRUE,100,TRUE
+Indole_3_acetic_acid,S1,secondary peak,[M+H]+,176.0706,5.97,-0.652,21,1360000,,FALSE,"This is tough, I would change. It's pretty close to the later one, but keep as FALSE",,,
+Indole_3_acetic_acid,S1,secondary peak,[M+H]+,176.0706,6.463,-0.167,15,8290000,,FALSE,Keep As False,,,
+Indole_3_acetic_acid,S1,secondary peak,[M+H]+,176.0706,7.443,0.854,34,5090000,,TRUE,Keep as True,,,
+Salicylic_acid,S2,main ion,[M+H]+,139.03897,6.742,0,71,1720000,,TRUE,,TRUE,65,TRUE
+Salicylic_acid,S2,adduct,[M-H2O+H]+,121.02841,6.742,0,50,1210000,,TRUE,,TRUE,100,TRUE
+Salicylic_acid,S2,secondary peak,[M+H]+,139.03897,6.898,0.165,52,1400000,,TRUE,,,,
+Salicylic_acid,S2,secondary peak,[M+H]+,139.03897,7.047,0.321,56,2660000,,TRUE,,,,
+Salicylic_acid,S2,secondary peak,[M+H]+,139.03897,7.538,0.826,18,202000,,TRUE,Mark as True,,,
+Lariciresinol,S1,main ion,[M-C7H10O3+H]+,219.10157,7.033,0,100,3.50E+08,,TRUE,,TRUE,96,TRUE
+Lariciresinol,S1,[M+H]+,[M+H]+,361.16456,7.033,0,48,341000,,TRUE,,FALSE,,FALSE
+Lariciresinol,S1,secondary peak,[M-C7H10O3+H]+,219.10157,6.493,-0.542,69,18100000,,TRUE,,,,
+Lariciresinol,S1,secondary peak,[M-C7H10O3+H]+,219.10157,6.716,-0.316,55,5300000,,FALSE,Mark as False doesn't look like a real peak,,,
+Lariciresinol,S1,secondary peak,[M-C7H10O3+H]+,219.10157,6.838,-0.199,17,158000,,FALSE,,,,
+Lariciresinol,S1,secondary peak,[M-C7H10O3+H]+,219.10157,7.967,0.942,15,23100000,,FALSE,,,,
+Rosmarinic_acid,S2,main ion,[M+Na]+,383.07374,7.059,0,88,7.40E+07,,TRUE,,TRUE,65,TRUE
+Rosmarinic_acid,S2,[M+H]+,[M+H]+,361.09179,7.059,0,72,11400000,,TRUE,,TRUE,87,TRUE
+Rosmarinic_acid,S2,adduct,[2M+Na]+,743.15826,7.059,0,63,15500000,,TRUE,,TRUE,95,TRUE
+Rosmarinic_acid,S2,adduct,[M-H2O+H]+,343.08123,7.059,0,45,2530000,,TRUE,,TRUE,88,TRUE
+Rosmarinic_acid,S2,adduct,[M+2H]2+,181.04953,7.059,0,81,9180000,,TRUE,,TRUE,87,TRUE
+Rosmarinic_acid,S2,adduct,[M+K]+,399.04768,7.059,0,67,5690000,,TRUE,,TRUE,0,FALSE
+Rosmarinic_acid,S2,adduct,[M+NH4]+,378.11834,7.059,0,15,3540000,,TRUE,,TRUE,85,TRUE
+Rosmarinic_acid,S2,adduct,[M-H+Fe]+,415.01108,7.059,0,61,475000,,TRUE,,TRUE,0,FALSE
+Rosmarinic_acid,S2,secondary peak,[M+Na]+,383.07374,6.291,-0.768,41,150000,added by hand: centWave missed it,TRUE,Real peak at 6.25 in the EIC (drift-corrected average); apex >= 5e4 at a consistent offset in 41% of injections,,,
+Rosmarinic_acid,S2,secondary peak,[M+Na]+,383.07374,6.517,-0.518,31,217000,,FALSE,This is missing a peak at 6.25 that centwave missed. ,,,
+Rosmarinic_acid,S2,secondary peak,[M+Na]+,383.07374,6.901,-0.152,84,35900000,,TRUE,,,,
+7_Methoxycoumarin,S1,main ion,[M+H]+,177.05462,7.23,0,100,1.45E+09,,TRUE,,TRUE,81,TRUE
+7_Methoxycoumarin,S1,adduct,[2M+Na]+,375.08391,7.23,0,61,1110000,,TRUE,,TRUE,0,FALSE
+Abscisic_acid,S2,main ion,[M+Na]+,287.12538,7.599,0,99,3.85E+08,,TRUE,,TRUE,0,FALSE
+Abscisic_acid,S2,[M+H]+,[M+H]+,265.14344,7.599,0,99,35300000,,TRUE,,TRUE,87,TRUE
+Abscisic_acid,S2,adduct,[M-H2O+H]+,247.13287,7.599,0,99,4.76E+08,,TRUE,,TRUE,89,TRUE
+Abscisic_acid,S2,adduct,[2M+H]+,529.2796,7.599,0,74,32600000,,TRUE,,TRUE,100,TRUE
+Abscisic_acid,S2,adduct,[2M+Na]+,551.26154,7.599,0,88,1.46E+08,,TRUE,,TRUE,24,FALSE
+Abscisic_acid,S2,adduct,[2M-H2O+H]+,511.26903,7.599,0,45,2690000,,TRUE,,TRUE,0,FALSE
+Abscisic_acid,S2,adduct,[M-3H2O+H]+,211.11174,7.599,0,97,7380000,,TRUE,,TRUE,100,TRUE
+Abscisic_acid,S2,adduct,[M+NH4]+,282.16998,7.599,0,74,3760000,,TRUE,,TRUE,92,TRUE
+Abscisic_acid,S2,secondary peak,[M+Na]+,287.12538,7.201,-0.397,10,417000,,FALSE,,,,
+Formononetin,S1,main ion,[M+H]+,269.08083,8.736,0,100,7.73E+08,,TRUE,,TRUE,96,TRUE
+Formononetin,S1,adduct,[M+Na]+,291.06278,8.736,0,100,2.09E+08,,TRUE,,TRUE,0,FALSE
+Formononetin,S1,adduct,[2M+Na]+,559.13634,8.736,0,100,8.30E+07,,TRUE,,TRUE,3,FALSE
+Piperine,S2,main ion,[M+H]+,286.14377,9.518,0,99,2.11E+09,,TRUE,,TRUE,100,TRUE
+Piperine,S2,adduct,[2M+H]+,571.28026,9.518,0,95,76100000,,TRUE,,TRUE,88,TRUE
+Piperine,S2,adduct,[2M+Na]+,593.26221,9.518,0,99,1.49E+08,,TRUE,,TRUE,21,FALSE
+Piperine,S2,adduct,[M+Na]+,308.12571,9.518,0,99,2.28E+08,,TRUE,,TRUE,0,FALSE
+Piperine,S2,adduct,[3M+Na]+,878.3987,9.518,0,52,1410000,,TRUE,,TRUE,0,FALSE
+Emodin,S1,main ion,[M+H]+,271.0601,10.526,0,84,30900000,,TRUE,,TRUE,93,TRUE
+Emodin,S1,secondary peak,[M+H]+,271.0601,10.832,0.314,13,1200000,,FALSE,,,,
+Nerolidol,S2,main ion,[M-H2O+H]+,205.19508,11.169,0,99,1.81E+08,,TRUE,,TRUE,90,TRUE
+Nerolidol,S2,[M+H]+,[M+H]+,223.20564,11.169,0,93,3670000,,TRUE,,TRUE,90,TRUE
+Nerolidol,S2,adduct,[2M-H2O+H]+,427.39344,11.169,0,64,25100000,,TRUE,,TRUE,95,TRUE
+Nerolidol,S2,adduct,[M+Na]+,245.18759,11.169,0,85,1020000,,TRUE,,TRUE,0,FALSE
+Nerolidol,S2,secondary peak,[M-H2O+H]+,205.19508,10.485,-0.69,34,1370000,,FALSE,Update on graph to be false,,,
+Nerolidol,S2,secondary peak,[M-H2O+H]+,205.19508,10.615,-0.544,14,683000,,FALSE,,,,
+Nerolidol,S2,secondary peak,[M-H2O+H]+,205.19508,11.081,-0.088,12,3.85E+08,,FALSE,,,,
+Nerolidol,S2,secondary peak,[M-H2O+H]+,205.19508,11.512,0.382,20,4850000,,FALSE,,,,
+Nerolidol,S2,secondary peak,[M-H2O+H]+,205.19508,11.829,0.716,15,1410000,,FALSE,,,,

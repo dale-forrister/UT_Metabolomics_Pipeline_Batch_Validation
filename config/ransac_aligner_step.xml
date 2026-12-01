@@ -1,0 +1,15 @@
+    <batchstep method="io.github.mzmine.modules.dataprocessing.align_ransac.RansacAlignerModule" module_name="RANSAC aligner" parameter_version="1">
+        <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
+        <parameter name="Feature list name">Aligned feature list</parameter>
+        <parameter name="m/z tolerance (sample-to-sample)">
+            <absolutetolerance>0.0015</absolutetolerance>
+            <ppmtolerance>5.0</ppmtolerance>
+        </parameter>
+        <parameter name="RT tolerance" unit="MINUTES">1.0</parameter>
+        <parameter name="RT tolerance after correction" unit="MINUTES">0.3</parameter>
+        <parameter name="RANSAC iterations">0</parameter>
+        <parameter name="Minimum number of points">0.5</parameter>
+        <parameter name="Threshold value">0.1</parameter>
+        <parameter name="Linear model">false</parameter>
+        <parameter name="Require same charge state">false</parameter>
+    </batchstep>

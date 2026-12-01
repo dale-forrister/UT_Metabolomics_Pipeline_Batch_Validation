@@ -1,0 +1,13 @@
+"label","batch_file","output_dir","ms1_noise_factor"
+"sweep2_ms1_noise_ms1nf5","batches/sweep2_ms1_noise_ms1nf5.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf5",5
+"sweep2_ms1_noise_ms1nf10","batches/sweep2_ms1_noise_ms1nf10.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf10",10
+"sweep2_ms1_noise_ms1nf25","batches/sweep2_ms1_noise_ms1nf25.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf25",25
+"sweep2_ms1_noise_ms1nf50","batches/sweep2_ms1_noise_ms1nf50.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf50",50
+"sweep2_ms1_noise_ms1nf100","batches/sweep2_ms1_noise_ms1nf100.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf100",100
+"sweep2_ms1_noise_ms1nf125","batches/sweep2_ms1_noise_ms1nf125.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf125",125
+"sweep2_ms1_noise_ms1nf150","batches/sweep2_ms1_noise_ms1nf150.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf150",150
+"sweep2_ms1_noise_ms1nf175","batches/sweep2_ms1_noise_ms1nf175.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf175",175
+"sweep2_ms1_noise_ms1nf200","batches/sweep2_ms1_noise_ms1nf200.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf200",200
+"sweep2_ms1_noise_ms1nf400","batches/sweep2_ms1_noise_ms1nf400.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf400",400
+"sweep2_ms1_noise_ms1nf800","batches/sweep2_ms1_noise_ms1nf800.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf800",800
+"sweep2_ms1_noise_ms1nf1600","batches/sweep2_ms1_noise_ms1nf1600.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep2_ms1_noise/sweep2_ms1_noise_ms1nf1600",1600

@@ -1,0 +1,6 @@
+"label","batch_file","output_dir","dup_rt_tol","dup_mode","dup_mz_ppm","dup_mz_abs"
+"sweep8_duplicates_default","batches/sweep8_duplicates_default.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep8_duplicates/sweep8_duplicates_default",0.1,"NEW AVERAGE",5,0.001
+"sweep8_duplicates_rt0p05","batches/sweep8_duplicates_rt0p05.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep8_duplicates/sweep8_duplicates_rt0p05",0.05,"NEW AVERAGE",5,0.001
+"sweep8_duplicates_rt0p2","batches/sweep8_duplicates_rt0p2.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep8_duplicates/sweep8_duplicates_rt0p2",0.2,"NEW AVERAGE",5,0.001
+"sweep8_duplicates_single","batches/sweep8_duplicates_single.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep8_duplicates/sweep8_duplicates_single",0.1,"SINGLE FEATURE",5,0.001
+"sweep8_duplicates_mz10ppm","batches/sweep8_duplicates_mz10ppm.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep8_duplicates/sweep8_duplicates_mz10ppm",0.1,"NEW AVERAGE",10,0.0015

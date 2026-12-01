@@ -1,0 +1,5 @@
+label,sig_std_groups_S1,sig_std_groups_S2,sig_background_S1,sig_background_S2,grp_rows_grouped_pct,grp_n_groups,grp_largest,grp_rows_std_group_pct,grp_rows_iin_pct,grp_links_expected,grp_links_possible,grp_links_corr,grp_links_direct,grp_corr_edges,grp_std_group_rows,grp_std_unexplained_sig_pct,grp_std_unexplained_small,grp_std_unexplained_pct,grp_links_iin,grp_main_labelled,grp_main_label_ok,grp_links_label,grp_miss_rt,grp_miss_codet,grp_miss_hcorr,grp_miss_shape,grp_std_one_group,grp_std_oversplit,grp_std_merged,grp_unexplained,grp_unexplained_ion
+sweep10_final_start,12.7,24.5,70.1,65.4,49.2,469,39,5.5,12,63,35,27,22,4137,226,16.3,13,61.5,7,8,4,5,1,2,1,4,14,5,0,179,39
+sweep10_final_normal,12.9,22.2,71.4,67.4,50.6,753,58,4.8,10.7,63,44,32,24,8626,353,20.8,58,77.9,5,9,7,5,2,3,3,4,13,8,0,299,23
+sweep10_final_large,13.9,24,69.1,64.8,47.6,442,30,4.9,10.4,63,37,27,21,3508,189,17.4,12,66.7,6,10,8,6,2,2,2,4,13,7,0,142,15
+sweep10_final_normal_noblank,11.2,19.5,74.9,71.5,51.7,850,58,4.3,11.3,63,44,32,24,9764,354,20.7,58,77.7,5,9,7,5,2,3,3,4,13,8,0,300,24

@@ -1,0 +1,22 @@
+compound,adduct,mz,standard_rt,rt_mad,group,neighbours,n_injections,pct_1_peak,pct_2_peaks,pct_3plus_peaks
+Raffinose,[M+Na]+,527.158256,0.699,0.011,single peak,"",100,85,15,0
+Methionine,[M+H]+,150.058326,0.744,0.011,close neighbour,"0.84 (+0.10, 20%)",100,75,25,0
+Citric_acid,[M+Na]+,215.016223,0.864,0.093,"close neighbour, drifts","0.77 (-0.13, 25%); 0.86 (+0.12, 20%)",76,39,38,22
+Gallic_acid,[M-H2O+H]+,153.018235,1.151,0.041,close neighbour,"0.99 (-0.17, 56%); 1.51 (+0.35, 76%)",72,15,25,60
+Phenylalanine,[M+H]+,166.086255,1.633,0.08,"close neighbour, drifts","1.43 (-0.19, 66%)",97,33,65,2
+L_Tryptophan,[M+H]+,205.097154,2.858,0.177,"neighbour, drifts","2.48 (-0.35, 62%)",96,38,53,9
+Caffeine,[M+H]+,195.087652,5.225,0.046,single peak,"",99,92,7,1
+p_coumaric_acid,[M-H2O+H]+,147.044056,5.807,0.027,close neighbour,"6.04 (+0.23, 67%)",95,14,82,4
+Dihydroxycoumarin,[M+H]+,179.033885,5.916,0.052,"single peak, drifts","",98,90,10,0
+3_Coumaric_acid,[M-H2O+H]+,147.044056,6.041,0.027,close neighbour,"5.81 (-0.23, 75%); 6.39 (+0.35, 77%)",87,0,7,93
+Gibberellic_acid,[M+Na]+,369.130859,6.34,0.025,neighbour,"5.91 (-0.42, 67%); 6.77 (+0.43, 42%)",100,24,37,39
+Indole_3_acetic_acid,[M+H]+,176.070605,6.595,0.023,close neighbour,"6.46 (-0.17, 15%)",100,75,21,4
+Salicylic_acid,[M+H]+,139.038971,6.742,0.072,"close neighbour, drifts","6.90 (+0.17, 52%); 7.05 (+0.32, 56%)",71,20,11,69
+Lariciresinol,[M-C7H10O3+H]+,219.101571,7.033,0.016,close neighbour,"6.72 (-0.32, 55%); 6.84 (-0.20, 17%)",100,35,62,3
+Rosmarinic_acid,[M+Na]+,383.073738,7.059,0.051,"close neighbour, drifts","6.90 (-0.15, 84%)",88,14,76,10
+7_Methoxycoumarin,[M+H]+,177.054621,7.23,0.02,single peak,"",100,85,10,5
+Abscisic_acid,[M+Na]+,287.12538,7.599,0.02,neighbour,"7.20 (-0.40, 10%)",99,80,19,1
+Formononetin,[M+H]+,269.080835,8.736,0.021,single peak,"",100,87,12,1
+Piperine,[M+H]+,286.14377,9.518,0.031,single peak,"",99,98,2,0
+Emodin,[M+H]+,271.0601,10.526,0.037,neighbour,"10.83 (+0.31, 13%)",86,88,12,0
+Nerolidol,[M-H2O+H]+,205.195077,11.169,0.037,close neighbour,"11.08 (-0.09, 12%); 11.51 (+0.38, 20%)",99,72,22,6

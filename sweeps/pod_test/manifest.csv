@@ -1,0 +1,3 @@
+"label","batch_file","output_dir","ms1_noise_factor"
+"pod_test_normal","batches/pod_test_normal.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/pod_test/pod_test_normal",50
+"pod_test_large","batches/pod_test_large.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/pod_test/pod_test_large",100

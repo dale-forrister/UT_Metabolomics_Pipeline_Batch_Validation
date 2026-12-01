@@ -1,0 +1,132 @@
+    <batchstep method="io.github.mzmine.modules.dataprocessing.id_ion_identity_networking.ionidnetworking.IonNetworkingModule" module_name="Ion identity networking" parameter_version="2">
+        <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
+        <parameter name="m/z tolerance (intra-sample)">
+            <absolutetolerance>0.0015</absolutetolerance>
+            <ppmtolerance>3.0</ppmtolerance>
+        </parameter>
+        <parameter name="Check">ONE FEATURE</parameter>
+        <parameter name="Min height">0.0</parameter>
+        <parameter libraryVersion="2" name="Ion library">
+            <ionLibrary id="2811d842-200c-429e-9e83-b835d900cb37">
+                <origin kind="local"/>
+                <name>detected 8 (+)</name>
+                <parts>
+                    <parts charge="1" formula="H" id="0" mass="1.00727645209073" name="H"/>
+                    <parts charge="1" formula="Na" id="1" mass="22.98922070009073" name="Na"/>
+                    <parts charge="1" formula="K" id="2" mass="38.96315810009073" name="K"/>
+                    <parts charge="1" formula="H4N" id="3" mass="18.03382554809073" name="NH4"/>
+                    <parts charge="0" formula="H2O" id="4" mass="18.010564684" name="H2O"/>
+                </parts>
+                <ionTypes>
+                    <ionTypes molecules="1">
+                        <part count="1" id="0"/>
+                    </ionTypes>
+                    <ionTypes molecules="1">
+                        <part count="1" id="1"/>
+                    </ionTypes>
+                    <ionTypes molecules="1">
+                        <part count="-1" id="4"/>
+                        <part count="1" id="0"/>
+                    </ionTypes>
+                    <ionTypes molecules="2">
+                        <part count="1" id="1"/>
+                    </ionTypes>
+                    <ionTypes molecules="1">
+                        <part count="-1" id="0"/>
+                        <part count="2" id="1"/>
+                    </ionTypes>
+                    <ionTypes molecules="1">
+                        <part count="1" id="3"/>
+                    </ionTypes>
+                    <ionTypes molecules="2">
+                        <part count="1" id="0"/>
+                    </ionTypes>
+                    <ionTypes molecules="1">
+                        <part count="1" id="2"/>
+                    </ionTypes>
+                </ionTypes>
+            </ionLibrary>
+        </parameter>
+        <parameter name="Annotation refinement" selected="true">
+            <parameter name="Minimum size" selected="false">2</parameter>
+            <parameter libraryVersion="2" name="Require main ions library" selected="false">
+                <ionLibrary id="b9e3d429-cd6b-302a-a709-a2c96f01ebbf">
+                    <origin kind="builtin"/>
+                    <name>mzmine default most common ions (+/-)</name>
+                    <savedDate>2026-11-04T23:23:26.037825</savedDate>
+                    <lastUpdatedDate>2026-10-31T17:17:11.146862</lastUpdatedDate>
+                    <parts>
+                        <parts charge="1" formula="H" id="0" mass="1.00727645209073" name="H"/>
+                        <parts charge="-1" id="1" mass="5.4857990927E-4" name="e"/>
+                        <parts charge="-1" formula="Cl" id="2" mass="34.96940125990927" name="Cl"/>
+                        <parts charge="1" formula="H4N" id="3" mass="18.03382554809073" name="NH4"/>
+                        <parts charge="1" formula="Na" id="4" mass="22.98922070009073" name="Na"/>
+                    </parts>
+                    <ionTypes>
+                        <ionTypes molecules="1">
+                            <part count="-1" id="0"/>
+                        </ionTypes>
+                        <ionTypes molecules="1">
+                            <part count="1" id="2"/>
+                        </ionTypes>
+                        <ionTypes molecules="1">
+                            <part count="-1" id="1"/>
+                        </ionTypes>
+                        <ionTypes molecules="1">
+                            <part count="1" id="0"/>
+                        </ionTypes>
+                        <ionTypes molecules="1">
+                            <part count="1" id="3"/>
+                        </ionTypes>
+                        <ionTypes molecules="1">
+                            <part count="1" id="4"/>
+                        </ionTypes>
+                        <ionTypes molecules="1">
+                            <part count="2" id="0"/>
+                        </ionTypes>
+                    </ionTypes>
+                </ionLibrary>
+            </parameter>
+            <parameter name="Delete smaller networks: Link threshold" selected="true">4</parameter>
+            <parameter name="Delete networks without monomer">true</parameter>
+            <parameter name="Only keep rows with ion ID">false</parameter>
+        </parameter>
+        <parameter name="Compound grouping" selected="false">
+            <parameter name="Componentizer" selected_item="simple_iin_correlation">
+                <module name="simple_iin_correlation">
+                    <parameter name="m/z tolerance (intra-sample)">
+                        <absolutetolerance>0.0015</absolutetolerance>
+                        <ppmtolerance>5.0</ppmtolerance>
+                    </parameter>
+                    <parameter name="RT tolerance" unit="MINUTES">0.04</parameter>
+                    <parameter name="Min network density">0.4</parameter>
+                </module>
+                <module name="weighted_graph">
+                    <parameter name="m/z tolerance (intra-sample)">
+                        <absolutetolerance>0.001</absolutetolerance>
+                        <ppmtolerance>5.0</ppmtolerance>
+                    </parameter>
+                    <parameter name="RT tolerance" unit="MINUTES">0.08</parameter>
+                    <parameter name="Weight: RT coherence">2.0</parameter>
+                    <parameter name="Weight: shape correlation">1.0</parameter>
+                    <parameter name="Weight: ion identity">0.5</parameter>
+                    <parameter name="Weight: isotope">0.5</parameter>
+                    <parameter name="Weight: annotation">0.5</parameter>
+                    <parameter name="Min core density">0.3</parameter>
+                    <parameter name="Core merge overlap">0.5</parameter>
+                    <parameter name="Assignment confidence">0.6</parameter>
+                    <parameter name="Near-tie margin">0.1</parameter>
+                    <parameter name="Size penalty threshold">10</parameter>
+                    <parameter name="Size penalty">0.3</parameter>
+                    <parameter name="RT spread threshold (min)">0.05</parameter>
+                    <parameter name="Message-passing rounds">3</parameter>
+                    <parameter name="Message-passing damping">0.5</parameter>
+                    <parameter name="Split on annotation conflict">true</parameter>
+                </module>
+            </parameter>
+            <parameter name="Representative row" selected_item="prefer_annotated">
+                <module name="prefer_annotated"/>
+                <module name="ion_type_ranking"/>
+            </parameter>
+        </parameter>
+    </batchstep>

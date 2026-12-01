@@ -1,0 +1,91 @@
+compound,adduct,cocktail,mz,expected_rt,ref_window,n_groups,group,kind,median_rt,mad_rt,median_offset,mad_offset,n_samples,median_height
+3_Coumaric_acid,[M-H2O+H]+,S1,147.044056,6.082,0.136,8,1,scattered peaks,5.37,0.1,-0.695,0.153,14,126000
+3_Coumaric_acid,[M-H2O+H]+,S1,147.044056,6.082,0.136,8,2,different compound,5.782,0.026,-0.303,0.009,18,11200000
+3_Coumaric_acid,[M-H2O+H]+,S1,147.044056,6.082,0.136,8,3,different compound,5.811,0.024,-0.227,0.01,65,7960000
+3_Coumaric_acid,[M-H2O+H]+,S1,147.044056,6.082,0.136,8,0,standard,6.041,0.027,0,0,87,2690000
+3_Coumaric_acid,[M-H2O+H]+,S1,147.044056,6.082,0.136,8,5,different compound,6.392,0.019,0.353,0.01,67,2190000
+3_Coumaric_acid,[M-H2O+H]+,S1,147.044056,6.082,0.136,8,4,different compound,6.407,0.033,0.329,0.005,17,2760000
+3_Coumaric_acid,[M-H2O+H]+,S1,147.044056,6.082,0.136,8,6,different compound,6.578,0.018,0.54,0.015,24,259000
+3_Coumaric_acid,[M-H2O+H]+,S1,147.044056,6.082,0.136,8,7,scattered peaks,6.859,0.092,0.821,0.118,7,92200
+7_Methoxycoumarin,[M+H]+,S1,177.054621,7.229,0.5,2,0,standard,7.23,0.02,0,0,100,6.92e+08
+7_Methoxycoumarin,[M+H]+,S1,177.054621,7.229,0.5,2,1,scattered peaks,7.883,0.204,0.63,0.204,27,1550000
+Abscisic_acid,[M+Na]+,S2,287.12538,7.61,0.5,4,1,different compound,7.201,0.015,-0.397,0.003,10,391000
+Abscisic_acid,[M+Na]+,S2,287.12538,7.61,0.5,4,2,scattered peaks,7.243,0.083,-0.37,0.004,5,1360000
+Abscisic_acid,[M+Na]+,S2,287.12538,7.61,0.5,4,0,standard,7.599,0.02,0,0,99,2.43e+08
+Abscisic_acid,[M+Na]+,S2,287.12538,7.61,0.5,4,3,scattered peaks,7.815,0.016,0.219,0.017,6,2110000
+Caffeine,[M+H]+,S2,195.087652,5.248,0.5,2,0,standard,5.225,0.046,0,0,99,1.45e+08
+Caffeine,[M+H]+,S2,195.087652,5.248,0.5,2,1,scattered peaks,5.911,0.277,0.533,0.269,10,390000
+Citric_acid,[M+Na]+,S2,215.016223,0.847,0.5,5,1,different compound,0.766,0.033,-0.134,0.03,19,412000
+Citric_acid,[M+Na]+,S2,215.016223,0.847,0.5,5,2,different compound,0.859,0.012,0.121,0.012,15,23700000
+Citric_acid,[M+Na]+,S2,215.016223,0.847,0.5,5,0,standard,0.864,0.093,0,0,76,1.1e+07
+Citric_acid,[M+Na]+,S2,215.016223,0.847,0.5,5,3,scattered peaks,1.149,0.045,0.308,0.103,27,3130000
+Citric_acid,[M+Na]+,S2,215.016223,0.847,0.5,5,4,scattered peaks,1.608,0.189,0.689,0.176,16,285000
+Dihydroxycoumarin,[M+H]+,S2,179.033885,5.913,0.5,5,1,different compound,5.218,0.028,-0.724,0.037,28,3480000
+Dihydroxycoumarin,[M+H]+,S2,179.033885,5.913,0.5,5,0,standard,5.916,0.052,0,0,98,2.53e+08
+Dihydroxycoumarin,[M+H]+,S2,179.033885,5.913,0.5,5,2,scattered peaks,6.386,0.617,0.441,0.553,17,2950000
+Dihydroxycoumarin,[M+H]+,S2,179.033885,5.913,0.5,5,4,different compound,6.468,0.022,0.596,0.015,47,8180000
+Dihydroxycoumarin,[M+H]+,S2,179.033885,5.913,0.5,5,3,different compound,6.491,0.021,0.55,0.011,41,7310000
+Emodin,[M+H]+,S1,271.0601,10.52,0.5,2,0,standard,10.526,0.037,0,0,86,2240000
+Emodin,[M+H]+,S1,271.0601,10.52,0.5,2,1,different compound,10.832,0.026,0.314,0.035,11,137000
+Formononetin,[M+H]+,S1,269.080835,8.731,0.5,3,1,scattered peaks,8.237,0.026,-0.501,0.018,4,277000
+Formononetin,[M+H]+,S1,269.080835,8.731,0.5,3,0,standard,8.736,0.021,0,0,100,4.7e+08
+Formononetin,[M+H]+,S1,269.080835,8.731,0.5,3,2,scattered peaks,9.094,0.144,0.44,0.15,16,2120000
+Gallic_acid,[M-H2O+H]+,S2,153.018235,1.188,0.5,5,1,scattered peaks,0.788,0.092,-0.396,0.166,15,216000
+Gallic_acid,[M-H2O+H]+,S2,153.018235,1.188,0.5,5,2,different compound,0.991,0.037,-0.169,0.027,40,454000
+Gallic_acid,[M-H2O+H]+,S2,153.018235,1.188,0.5,5,0,standard,1.151,0.041,0,0,72,943000
+Gallic_acid,[M-H2O+H]+,S2,153.018235,1.188,0.5,5,3,different compound,1.506,0.033,0.348,0.023,55,553000
+Gallic_acid,[M-H2O+H]+,S2,153.018235,1.188,0.5,5,4,scattered peaks,1.923,0.113,0.773,0.155,17,81300
+Gibberellic_acid,[M+Na]+,S2,369.130859,6.342,0.5,6,1,different compound,5.526,0.021,-0.81,0.015,77,3900000
+Gibberellic_acid,[M+Na]+,S2,369.130859,6.342,0.5,6,2,different compound,5.912,0.014,-0.416,0.013,67,2080000
+Gibberellic_acid,[M+Na]+,S2,369.130859,6.342,0.5,6,0,standard,6.34,0.025,0,0,100,54700000
+Gibberellic_acid,[M+Na]+,S2,369.130859,6.342,0.5,6,4,different compound,6.767,0.027,0.434,0.01,42,1620000
+Gibberellic_acid,[M+Na]+,S2,369.130859,6.342,0.5,6,3,scattered peaks,6.844,0.405,0.427,0.51,11,279000
+Gibberellic_acid,[M+Na]+,S2,369.130859,6.342,0.5,6,5,different compound,6.99,0.024,0.658,0.007,32,659000
+Indole_3_acetic_acid,[M+H]+,S1,176.070605,6.604,0.5,7,1,different compound,5.97,0.052,-0.652,0.019,21,668000
+Indole_3_acetic_acid,[M+H]+,S1,176.070605,6.604,0.5,7,2,scattered peaks,6.2,0.397,-0.403,0.415,13,3560000
+Indole_3_acetic_acid,[M+H]+,S1,176.070605,6.604,0.5,7,3,different compound,6.463,0.04,-0.167,0.007,15,3500000
+Indole_3_acetic_acid,[M+H]+,S1,176.070605,6.604,0.5,7,0,standard,6.595,0.023,0,0,100,34800000
+Indole_3_acetic_acid,[M+H]+,S1,176.070605,6.604,0.5,7,4,scattered peaks,7.175,0.189,0.557,0.18,13,2330000
+Indole_3_acetic_acid,[M+H]+,S1,176.070605,6.604,0.5,7,6,different compound,7.443,0.012,0.854,0.006,34,2040000
+Indole_3_acetic_acid,[M+H]+,S1,176.070605,6.604,0.5,7,5,different compound,7.447,0.035,0.814,0.01,16,2800000
+L_Tryptophan,[M+H]+,S1,205.097154,2.901,0.5,3,1,different compound,2.477,0.168,-0.354,0.075,60,18900000
+L_Tryptophan,[M+H]+,S1,205.097154,2.901,0.5,3,0,standard,2.858,0.177,0,0,96,32400000
+L_Tryptophan,[M+H]+,S1,205.097154,2.901,0.5,3,2,scattered peaks,3.473,0.362,0.508,0.136,11,4510000
+Lariciresinol,[M-C7H10O3+H]+,S1,219.101571,7.036,0.5,6,1,different compound,6.451,0.062,-0.593,0.025,11,375000
+Lariciresinol,[M-C7H10O3+H]+,S1,219.101571,7.036,0.5,6,2,different compound,6.493,0.018,-0.542,0.012,69,7310000
+Lariciresinol,[M-C7H10O3+H]+,S1,219.101571,7.036,0.5,6,3,different compound,6.716,0.016,-0.316,0.013,55,2050000
+Lariciresinol,[M-C7H10O3+H]+,S1,219.101571,7.036,0.5,6,4,different compound,6.838,0.26,-0.199,0.074,17,170000
+Lariciresinol,[M-C7H10O3+H]+,S1,219.101571,7.036,0.5,6,0,standard,7.033,0.016,0,0,100,1.79e+08
+Lariciresinol,[M-C7H10O3+H]+,S1,219.101571,7.036,0.5,6,5,different compound,7.967,0.011,0.942,0.006,15,24500000
+Methionine,[M+H]+,S1,150.058326,0.762,0.5,3,0,standard,0.744,0.011,0,0,100,4.7e+07
+Methionine,[M+H]+,S1,150.058326,0.762,0.5,3,1,different compound,0.84,0.006,0.101,0.005,20,5660000
+Methionine,[M+H]+,S1,150.058326,0.762,0.5,3,2,scattered peaks,1.127,0.111,0.386,0.107,7,591000
+Nerolidol,[M-H2O+H]+,S2,205.195077,11.15,0.5,6,1,different compound,10.485,0.036,-0.69,0.01,34,561000
+Nerolidol,[M-H2O+H]+,S2,205.195077,11.15,0.5,6,2,different compound,10.615,0.06,-0.544,0.012,14,301000
+Nerolidol,[M-H2O+H]+,S2,205.195077,11.15,0.5,6,3,different compound,11.081,0.063,-0.088,0.006,12,4e+07
+Nerolidol,[M-H2O+H]+,S2,205.195077,11.15,0.5,6,0,standard,11.169,0.037,0,0,99,61100000
+Nerolidol,[M-H2O+H]+,S2,205.195077,11.15,0.5,6,4,different compound,11.512,0.084,0.382,0.092,20,249000
+Nerolidol,[M-H2O+H]+,S2,205.195077,11.15,0.5,6,5,different compound,11.829,0.071,0.716,0.066,15,391000
+Phenylalanine,[M+H]+,S2,166.086255,1.663,0.5,3,1,scattered peaks,0.993,0.123,-0.632,0.125,31,202000
+Phenylalanine,[M+H]+,S2,166.086255,1.663,0.5,3,2,different compound,1.43,0.093,-0.192,0.033,64,51500000
+Phenylalanine,[M+H]+,S2,166.086255,1.663,0.5,3,0,standard,1.633,0.08,0,0,97,66300000
+Piperine,[M+H]+,S2,286.14377,9.518,0.5,1,0,standard,9.518,0.031,0,0,99,1.17e+09
+Raffinose,[M+Na]+,S1,527.158256,0.679,0.5,2,0,standard,0.699,0.011,0,0,100,56800000
+Raffinose,[M+Na]+,S1,527.158256,0.679,0.5,2,1,scattered peaks,1.091,0.202,0.385,0.203,17,370000
+Rosmarinic_acid,[M+Na]+,S2,383.073738,7.052,0.5,3,1,different compound,6.517,0.089,-0.518,0.071,27,275000
+Rosmarinic_acid,[M+Na]+,S2,383.073738,7.052,0.5,3,2,different compound,6.901,0.047,-0.152,0.007,74,9040000
+Rosmarinic_acid,[M+Na]+,S2,383.073738,7.052,0.5,3,0,standard,7.059,0.051,0,0,88,21100000
+Salicylic_acid,[M+H]+,S2,139.038971,6.8,0.5,7,1,scattered peaks,6.432,0.242,-0.356,0.16,29,110000
+Salicylic_acid,[M+H]+,S2,139.038971,6.8,0.5,7,0,standard,6.742,0.072,0,0,71,813000
+Salicylic_acid,[M+H]+,S2,139.038971,6.8,0.5,7,2,different compound,6.857,0.078,-0.151,0.01,12,339000
+Salicylic_acid,[M+H]+,S2,139.038971,6.8,0.5,7,3,different compound,6.898,0.054,0.165,0.018,37,896000
+Salicylic_acid,[M+H]+,S2,139.038971,6.8,0.5,7,4,different compound,7.047,0.051,0.321,0.025,40,1100000
+Salicylic_acid,[M+H]+,S2,139.038971,6.8,0.5,7,6,different compound,7.538,0.03,0.826,0.005,13,131000
+Salicylic_acid,[M+H]+,S2,139.038971,6.8,0.5,7,5,scattered peaks,7.566,0.046,0.649,0.197,17,262000
+p_coumaric_acid,[M-H2O+H]+,S1,147.044056,5.81,0.136,7,1,scattered peaks,5.324,0.044,-0.494,0.036,8,147000
+p_coumaric_acid,[M-H2O+H]+,S1,147.044056,5.81,0.136,7,0,standard,5.807,0.027,0,0,95,8990000
+p_coumaric_acid,[M-H2O+H]+,S1,147.044056,5.81,0.136,7,2,different compound,6.04,0.025,0.227,0.01,64,2800000
+p_coumaric_acid,[M-H2O+H]+,S1,147.044056,5.81,0.136,7,3,different compound,6.079,0.037,0.303,0.009,18,3410000
+p_coumaric_acid,[M-H2O+H]+,S1,147.044056,5.81,0.136,7,4,different compound,6.392,0.02,0.58,0.008,74,2250000
+p_coumaric_acid,[M-H2O+H]+,S1,147.044056,5.81,0.136,7,5,different compound,6.413,0.024,0.634,0.006,19,2400000
+p_coumaric_acid,[M-H2O+H]+,S1,147.044056,5.81,0.136,7,6,different compound,6.578,0.017,0.763,0.012,26,259000

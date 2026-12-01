@@ -1,0 +1,49 @@
+1. 7664 rows, 200 injections | filled: 62.6% of values, 16.9% of signal
+   filled value / row's median detected area: median 0.29, quartiles 0.11-0.66; below 0.1: 23%, below 0.01: 2%
+
+2. rows by injections detected in:
+   detected_in  rows filled_pct signal_pct fill_vs_peak
+        <char> <int>      <num>      <num>        <num>
+1:         1-2  2830       93.5        5.3         0.36
+2:         3-5  1209       88.2        2.9         0.34
+3:        6-20  1765       75.6        9.4         0.31
+4:      21-100  1727       41.8       49.4         0.21
+5:        >100   133       20.6       33.0         0.19
+
+3. rows detected in one cocktail only (absent from the other):
+   detected_in_at_least  rows absent_injections_filled_pct rows_with_a_fill
+                  <num> <int>                        <num>            <int>
+1:                   10  1202                          0.4               94
+2:                   25   602                          0.4               57
+3:                   50   203                          0.8               44
+   fill_vs_present_median
+                    <num>
+1:                 0.0120
+2:                 0.0080
+3:                 0.0065
+
+4a. row filters (expected ions with a row: 48 of 63):
+                                      filter rows_removed rows_removed_pct
+                                      <char>        <int>            <num>
+1:                detected in < 2 injections         1944             25.4
+2:                detected in < 3 injections         2830             36.9
+3: detected in < 3 injections of every group         4093             53.4
+4: detected in < 5 injections of every group         5052             65.9
+5:                    > 90% of values filled         1696             22.1
+6:                    > 80% of values filled         3028             39.5
+   signal_removed_pct expected_ions_lost
+                <num>              <int>
+1:                2.8                  4
+2:                5.3                  4
+3:               10.8                  6
+4:               18.2                  7
+5:                8.6                  4
+6:               14.1                  7
+
+4b. value filters:
+   remove fills below area 10000: 6% of all fills removed | standards' own fills above background kept 145 of 158
+   remove fills below area 20000: 14% of all fills removed | standards' own fills above background kept 126 of 158
+   remove fills below area 50000: 32% of all fills removed | standards' own fills above background kept 99 of 158
+   (1st percentile of detected areas: 33436)
+   keep a fill only if the row is detected in >= 1 injection of the same group: 59% of fills kept (63% of filled signal)
+     standards' main ions: own-cocktail fills kept 172 of 186; fills where the standard is absent kept 47 of 88 (plus 102 picked peaks there)

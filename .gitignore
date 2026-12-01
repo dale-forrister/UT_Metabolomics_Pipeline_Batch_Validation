@@ -1,0 +1,49 @@
+# raw data and mzmine exports (large)
+data/mzML/
+mzmine_out/
+
+# run logs, run outputs and template backups
+sweeps/*/logs/
+sweeps/*/run.out
+sweeps/*.out
+*.bak
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+
+# JVM crash logs
+hs_err_pid*.log
+
+# Regenerable sweep plots and EIC cache: commit only the plots shown in the README;
+# plot_eic_features.R / gapfill_diag.R / eic_groups.R regenerate everything else.
+sweeps/*/results/*_eic_features.png
+sweeps/*/results/*_gapfill.png
+config/eic_groups/eic_cache.rds
+config/eic_groups/eics.png
+
+# Keep: the plots referenced in README.md
+!sweeps/sweep10_final/results/sweep10_final_normal_eic_features.png
+!sweeps/sweep10_final/results/sweep10_final_start_eic_features.png
+!sweeps/sweep2_ms1_noise/results/sweep2_ms1_noise_ms1nf25_eic_features.png
+!sweeps/sweep2_ms1_noise/results/sweep2_ms1_noise_ms1nf50_eic_features.png
+!sweeps/sweep3_chromatogram_builder/results/sweep3_chromatogram_builder_default_eic_features.png
+!sweeps/sweep3_chromatogram_builder/results/sweep3_chromatogram_builder_ppm5_eic_features.png
+!sweeps/sweep4_resolver/results/sweep4_resolver_default_eic_features.png
+!sweeps/sweep4_resolver/results/sweep4_resolver_range0p1_dur2_eic_features.png
+!sweeps/sweep5_alignment/results/sweep5_alignment_default_eic_features.png
+!sweeps/sweep5_alignment/results/sweep5_alignment_rt0p75_eic_features.png
+!sweeps/sweep7_gapfill/results/sweep7_gapfill_default_eic_features.png
+!sweeps/sweep7_gapfill/results/sweep7_gapfill_default_gapfill.png
+!sweeps/sweep7_gapfill/results/sweep7_gapfill_off_eic_features.png
+!sweeps/sweep8b_duplicates/results/sweep8b_duplicates_off_eic_features.png
+!sweeps/sweep8b_duplicates/results/sweep8b_duplicates_single_rt0p05_eic_features.png
+!sweeps/sweep8_duplicates/results/sweep8_duplicates_default_eic_features.png
+!sweeps/sweep8_duplicates/results/sweep8_duplicates_rt0p2_eic_features.png
+!sweeps/sweep8_duplicates/results/sweep8_duplicates_single_eic_features.png

@@ -1,0 +1,7 @@
+"label","batch_file","output_dir","join_mz_tol_ppm","join_mz_tol_abs"
+"sweep5b_alignment_mz_default","batches/sweep5b_alignment_mz_default.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep5b_alignment_mz/sweep5b_alignment_mz_default",5,0.0015
+"sweep5b_alignment_mz_ppm3","batches/sweep5b_alignment_mz_ppm3.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep5b_alignment_mz/sweep5b_alignment_mz_ppm3",3,1e-04
+"sweep5b_alignment_mz_ppm5","batches/sweep5b_alignment_mz_ppm5.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep5b_alignment_mz/sweep5b_alignment_mz_ppm5",5,1e-04
+"sweep5b_alignment_mz_ppm10","batches/sweep5b_alignment_mz_ppm10.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep5b_alignment_mz/sweep5b_alignment_mz_ppm10",10,1e-04
+"sweep5b_alignment_mz_ppm20","batches/sweep5b_alignment_mz_ppm20.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep5b_alignment_mz/sweep5b_alignment_mz_ppm20",20,1e-04
+"sweep5b_alignment_mz_ppm10_da0p0015","batches/sweep5b_alignment_mz_ppm10_da0p0015.mzbatch","/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/sweeps/sweep5b_alignment_mz/sweep5b_alignment_mz_ppm10_da0p0015",10,0.0015

@@ -1,0 +1,14 @@
+label,sig_std_groups_S1,sig_std_groups_S2,sig_background_S1,sig_background_S2,grp_rows_grouped_pct,grp_n_groups,grp_largest,grp_rows_std_group_pct,grp_rows_iin_pct,grp_links_expected,grp_links_possible,grp_links_corr,grp_links_direct,grp_corr_edges,grp_std_group_rows,grp_std_unexplained_sig_pct,grp_std_unexplained_small,grp_std_unexplained_pct,grp_links_iin,grp_main_labelled,grp_main_label_ok,grp_links_label,grp_miss_rt,grp_miss_codet,grp_miss_hcorr,grp_miss_shape,grp_std_one_group,grp_std_oversplit,grp_std_merged,grp_unexplained,grp_unexplained_ion
+sweep9_grouping_default,13.5,23.4,71.1,66.6,52,772,68,5.3,12.1,63,44,32,24,9787,408,21.4,61,74.5,4,8,4,2,2,3,3,4,13,8,0,354,49
+sweep9_grouping_iso_ms2false,12.9,22.2,71.4,67.4,50.6,753,58,4.8,12.2,63,44,32,24,8626,353,20.8,58,77.9,4,8,4,2,2,3,3,4,13,8,0,299,23
+sweep9_grouping_iso_off,13.3,23.7,70.7,66.2,59.5,978,84,5.7,13.1,63,44,33,24,14541,493,20.4,84,70.6,3,8,3,1,2,3,2,4,14,7,0,438,89
+sweep9_grouping_shape0p8,14.1,23.5,71.1,66.6,53.5,759,77,5.5,12.5,63,44,32,25,10282,459,23.8,64,76.3,5,9,5,3,2,3,3,4,13,8,2,400,49
+sweep9_grouping_shape0p9,13.3,23.2,71.1,66.6,48.8,772,68,4.3,11.6,63,44,29,23,8909,331,20.6,55,69.8,4,8,4,2,2,3,4,6,12,9,0,280,48
+sweep9_grouping_height0p5,14.7,24,71.1,66.6,61.5,776,125,7.1,15.9,63,44,38,30,14924,544,23.3,105,77.8,4,8,5,4,2,2,1,1,16,5,0,484,60
+sweep9_grouping_height0p9,11.7,20.6,71.1,66.6,32.3,714,32,2.2,5.9,63,44,17,11,3740,167,13.8,18,59.9,4,8,4,4,2,3,19,3,8,13,0,129,29
+sweep9_grouping_corrrt0p03,12.5,22.2,71.1,66.6,48,764,51,4.4,11,63,44,28,22,8665,334,17.8,54,74,4,7,3,2,2,3,6,5,12,9,0,285,38
+sweep9_grouping_corrrt0p1,13.6,24.8,71.1,66.6,54.4,745,128,5.7,12.6,63,44,33,24,10613,438,23.3,66,75.3,3,8,3,1,1,3,2,5,14,7,0,383,52
+sweep9_grouping_iin_common4,13.5,23.4,71.1,66.6,52,772,68,5.3,10.6,63,44,32,24,9787,408,21.4,61,74.5,5,9,7,5,2,3,3,4,13,8,0,354,49
+sweep9_grouping_iin_comprehensive27,13.5,23.4,71.1,66.6,52,772,68,5.3,13,63,44,32,24,9787,408,21.4,61,74.5,6,11,5,4,2,3,3,4,13,8,0,354,49
+sweep9_grouping_iin_detected8,13.5,23.4,71.1,66.6,52,772,68,5.3,11.6,63,44,32,24,9787,408,21.4,61,74.5,4,8,4,2,2,3,3,4,13,8,0,354,49
+sweep9_grouping_iin_off,13.5,23.4,71.1,66.6,52,772,68,5.3,0,63,44,32,24,9787,408,21.4,61,74.5,0,0,0,0,2,3,3,4,13,8,0,354,49

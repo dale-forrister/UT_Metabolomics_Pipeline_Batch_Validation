@@ -1,0 +1,5 @@
+label,cmp_n,cmp_multi,cmp_ions_possible,cmp_ions_in,cmp_std_one,cmp_std_split,cmp_mass_ok,cmp_merged,cmp_std_rows,cmp_std_median_size,cmp_std_largest,cmp_std_background,cmp_largest
+sweep10_final_start,2716,553,35,20,11,8,4,0,150,6,27,0,27
+sweep10_final_normal,4782,962,44,23,9,12,6,0,176,6,27,0,27
+sweep10_final_large,2589,516,37,16,9,11,5,0,116,3.5,22,0,22
+sweep10_final_normal_noblank,5215,1078,44,23,9,12,6,0,176,6,27,0,27

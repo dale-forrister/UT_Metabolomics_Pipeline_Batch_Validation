@@ -1,0 +1,754 @@
+run,row_id,row_mz,row_rt,compound,ion,cosine,signals,chimeric,row_expected,cls
+sweep1_annotation_current,372,272.06495,0.677,Raffinose,[M+Ca]2+,0.968,56,False,Raffinose [M+Ca]2+,correct
+sweep1_annotation_current,372,272.06495,0.677,Raffinose,[M+Ca]2+,0.956,,False,Raffinose [M+Ca]2+,correct
+sweep1_annotation_current,375,505.17561,0.679,Raffinose,[M+H]+,0.999,15,False,Raffinose [M+H]+,correct
+sweep1_annotation_current,377,1026.3704,0.679,Raffinose,[2M+NH4]+,0.979,12,False,,unlisted
+sweep1_annotation_current,390,522.20234,0.68,Raffinose,[M+NH4]+,0.978,19,False,Raffinose [M+NH4]+,correct
+sweep1_annotation_current,390,522.20234,0.68,Raffinose,[M+NH4]+,0.977,,False,Raffinose [M+NH4]+,correct
+sweep1_annotation_current,388,527.15763,0.681,Raffinose,[M+Na]+,0.995,8,False,Raffinose [M+Na]+,correct
+sweep1_annotation_current,388,527.15763,0.681,Raffinose,[M+Na]+,0.995,8,False,Raffinose [M+Na]+,correct
+sweep1_annotation_current,399,558.08688,0.684,Raffinose,[M+Fe-2H]+,0.977,28,False,,unlisted
+sweep1_annotation_current,484,133.03172,0.732,Methionine,[M+H-NH3]+,0.968,32,False,,unlisted
+sweep1_annotation_current,484,133.03172,0.732,Methionine,[M+H-NH3]+,0.963,,False,,unlisted
+sweep1_annotation_current,481,150.05823,0.733,Methionine,[M+H]+,0.937,59,False,Methionine [M+H]+,correct
+sweep1_annotation_current,481,150.05823,0.733,Methionine,[M+H]+,0.911,,False,Methionine [M+H]+,correct
+sweep1_annotation_current,450,129.0181,0.757,Citric_acid,[M+H-CH2O2-H2O]+,0.911,,False,,unlisted
+sweep1_annotation_current,450,129.0181,0.757,Citric_acid,[M+H-CH2O2-H2O]+,0.879,,False,,unlisted
+sweep1_annotation_current,518,172.04005,0.763,Methionine,[M+Na]+,0.915,19,False,Methionine [M+Na]+,correct
+sweep1_annotation_current,572,194.02213,0.798,Methionine,[M+2Na-H]+,0.868,9,False,Methionine [M-H+2Na]+,correct
+sweep1_annotation_current,572,194.02213,0.798,Methionine,[M+2Na-H]+,0.746,,False,Methionine [M-H+2Na]+,correct
+sweep1_annotation_current,551,407.0428,0.812,Citric_acid,[2M+Na]+,0.886,40,False,Citric_acid [2M+Na]+,correct
+sweep1_annotation_current,452,193.0342,0.834,Citric_acid,[M+H]+,0.942,33,False,Citric_acid [M+H]+,correct
+sweep1_annotation_current,452,193.0342,0.834,Citric_acid,[M+H]+,0.913,,False,Citric_acid [M+H]+,correct
+sweep1_annotation_current,453,210.06073,0.844,Citric_acid,[M+NH4]+,0.956,18,False,Citric_acid [M+NH4]+,correct
+sweep1_annotation_current,453,210.06073,0.844,Citric_acid,[M+NH4]+,0.928,,False,Citric_acid [M+NH4]+,correct
+sweep1_annotation_current,591,175.02357,0.852,Citric_acid,[M+H-H2O]+,0.974,23,False,Citric_acid [M-H2O+H]+,correct
+sweep1_annotation_current,591,175.02357,0.852,Citric_acid,[M+H-H2O]+,0.942,,False,Citric_acid [M-H2O+H]+,correct
+sweep1_annotation_current,606,129.01809,0.861,Citric_acid,[M+H-CH2O2-H2O]+,0.977,,False,,unlisted
+sweep1_annotation_current,606,129.01809,0.861,Citric_acid,[M+H-CH2O2-H2O]+,0.958,,False,,unlisted
+sweep1_annotation_current,677,139.0025,1.027,Citric_acid,[M+H-3H2O]+,0.983,46,False,Citric_acid [M-3H2O+H]+,correct
+sweep1_annotation_current,677,139.0025,1.027,Citric_acid,[M+H-3H2O]+,0.909,,False,Citric_acid [M-3H2O+H]+,correct
+sweep1_annotation_current,719,153.01811,1.163,Gallic_acid,[M+H-H2O]+,0.958,57,False,Gallic_acid [M-H2O+H]+,correct
+sweep1_annotation_current,719,153.01811,1.163,Gallic_acid,[M+H-H2O]+,0.941,,False,Gallic_acid [M-H2O+H]+,correct
+sweep1_annotation_current,713,171.02869,1.167,Gallic_acid,[M+H]+,0.929,38,False,Gallic_acid [M+H]+,correct
+sweep1_annotation_current,1013,149.05961,1.653,Phenylalanine,[M+H-NH3]+,0.971,53,False,,unlisted
+sweep1_annotation_current,1013,149.05961,1.653,Phenylalanine,[M+H-NH3]+,0.964,,False,,unlisted
+sweep1_annotation_current,1011,166.08611,1.655,Phenylalanine,[M+H]+,0.994,39,False,Phenylalanine [M+H]+,correct
+sweep1_annotation_current,1011,166.08611,1.655,Phenylalanine,[M+H]+,0.992,,False,Phenylalanine [M+H]+,correct
+sweep1_annotation_current,1020,188.06802,1.667,Phenylalanine,[M+Na]+,0.775,8,False,Phenylalanine [M+Na]+,correct
+sweep1_annotation_current,1190,249.06076,2.875,L_Tryptophan,[M+2Na-H]+,0.855,11,False,L_Tryptophan [M-H+2Na]+,correct
+sweep1_annotation_current,1210,409.18646,2.912,L_Tryptophan,[2M+H]+,0.996,9,False,L_Tryptophan [2M+H]+,correct
+sweep1_annotation_current,1210,409.18646,2.912,L_Tryptophan,[2M+H]+,0.992,,False,L_Tryptophan [2M+H]+,correct
+sweep1_annotation_current,1205,188.07045,2.916,L_Tryptophan,[M+H-NH3]+,0.996,19,False,,unlisted
+sweep1_annotation_current,1207,205.097,2.918,L_Tryptophan,[M+H]+,0.99,31,False,L_Tryptophan [M+H]+,correct
+sweep1_annotation_current,1206,227.07887,2.918,L_Tryptophan,[M+Na]+,0.979,6,False,L_Tryptophan [M+Na]+,correct
+sweep1_annotation_current,1206,227.07887,2.918,L_Tryptophan,[M+Na]+,0.972,,False,L_Tryptophan [M+Na]+,correct
+sweep1_annotation_current,2024,195.08747,5.248,Caffeine,[M+H]+,0.927,15,False,Caffeine [M+H]+,correct
+sweep1_annotation_current,2024,195.08747,5.248,Caffeine,[M+H]+,0.919,,False,Caffeine [M+H]+,correct
+sweep1_annotation_current,2642,147.04399,5.798,p_coumaric_acid,[M+H-H2O]+,0.964,5,False,p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_current,2660,165.05465,5.804,p_coumaric_acid,[M+H]+,0.837,59,False,p_coumaric_acid [M+H]+,correct
+sweep1_annotation_current,2740,379.04188,5.897,Dihydroxycoumarin,[2M+Na]+,0.961,4,False,Dihydroxycoumarin [2M+Na]+,correct
+sweep1_annotation_current,2740,379.04188,5.897,Dihydroxycoumarin,[2M+Na]+,0.956,,False,Dihydroxycoumarin [2M+Na]+,correct
+sweep1_annotation_current,2807,179.03371,5.921,Dihydroxycoumarin,[M+H]+,0.939,22,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_current,2807,179.03371,5.921,Dihydroxycoumarin,[M+H]+,0.934,,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_current,2936,165.05464,6.031,3_Coumaric_acid,[M+H]+,0.894,72,False,3_Coumaric_acid [M+H]+,correct
+sweep1_annotation_current,2932,147.04397,6.033,3_Coumaric_acid,[M+H-H2O]+,0.8,9,False,p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_current,3250,165.05463,6.28,3_Coumaric_acid,[M+H]+,0.894,76,False,,unlisted
+sweep1_annotation_current,3307,283.13258,6.335,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.986,,False,,unlisted
+sweep1_annotation_current,3307,283.13258,6.335,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.968,,False,,unlisted
+sweep1_annotation_current,3310,329.13796,6.335,Gibberellic_acid,[M+H-H2O]+,0.969,210,False,Gibberellic_acid [M-H2O+H]+,correct
+sweep1_annotation_current,3310,329.13796,6.335,Gibberellic_acid,[M+H-H2O]+,0.901,,False,Gibberellic_acid [M-H2O+H]+,correct
+sweep1_annotation_current,3300,347.14842,6.337,Gibberellic_acid,[M+H]+,0.988,73,False,Gibberellic_acid [M+H]+,correct
+sweep1_annotation_current,3300,347.14842,6.337,Gibberellic_acid,[M+H]+,0.967,,False,Gibberellic_acid [M+H]+,correct
+sweep1_annotation_current,3269,715.27152,6.341,Gibberellic_acid,[2M+Na]+,0.999,4,False,Gibberellic_acid [2M+Na]+,correct
+sweep1_annotation_current,3358,364.17496,6.345,Gibberellic_acid,[M+NH4]+,0.984,94,False,Gibberellic_acid [M+NH4]+,correct
+sweep1_annotation_current,3358,364.17496,6.345,Gibberellic_acid,[M+NH4]+,0.978,,False,Gibberellic_acid [M+NH4]+,correct
+sweep1_annotation_current,3760,175.06275,6.597,Indole_3_acetic_acid,[M-e]+,0.984,25,False,Indole_3_acetic_acid [M-e]+,correct
+sweep1_annotation_current,3766,176.07047,6.601,Indole_3_acetic_acid,[M+H]+,0.967,33,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_current,3766,176.07047,6.601,Indole_3_acetic_acid,[M+H]+,0.899,,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_current,3769,198.05243,6.601,Indole_3_acetic_acid,[M+Na]+,0.856,4,False,Indole_3_acetic_acid [M+Na]+,correct
+sweep1_annotation_current,3715,351.13362,6.602,Indole_3_acetic_acid,[2M+H]+,0.991,52,False,Indole_3_acetic_acid [2M+H]+,correct
+sweep1_annotation_current,3911,139.03895,6.717,Salicylic_acid,[M+H]+,0.984,35,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_current,3911,139.03895,6.717,Salicylic_acid,[M+H]+,0.974,,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_current,4015,121.02833,6.738,Salicylic_acid,[M+H-H2O]+,0.944,33,False,Salicylic_acid [M-H2O+H]+,correct
+sweep1_annotation_current,4201,139.03893,6.835,Salicylic_acid,[M+H]+,0.918,35,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_current,4201,139.03893,6.835,Salicylic_acid,[M+H]+,0.901,,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_current,4215,163.03885,6.887,Rosmarinic_acid,[M+H-C9H10O5]+,0.984,24,False,,unlisted
+sweep1_annotation_current,4215,163.03885,6.887,Rosmarinic_acid,[M+H-C9H10O5]+,0.978,,False,,unlisted
+sweep1_annotation_current,4250,361.09147,6.894,Rosmarinic_acid,[M+H]+,0.96,31,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_current,4250,361.09147,6.894,Rosmarinic_acid,[M+H]+,0.727,,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_current,4251,378.11807,6.902,Rosmarinic_acid,[M+NH4]+,0.867,20,False,Rosmarinic_acid [M+NH4]+,correct
+sweep1_annotation_current,4193,383.07329,6.908,Rosmarinic_acid,[M+Na]+,0.972,6,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_current,4193,383.07329,6.908,Rosmarinic_acid,[M+Na]+,0.965,,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_current,4346,181.04937,6.912,Rosmarinic_acid,[M+2H]2+,0.902,33,False,Rosmarinic_acid [M+2H]2+,correct
+sweep1_annotation_current,4532,219.1014,7.03,Lariciresinol,[M+H-C7H10O3]+,0.968,61,False,Lariciresinol [M-C7H10O3+H]+,correct
+sweep1_annotation_current,4563,721.32078,7.036,Lariciresinol,[2M+H]+,0.99,36,False,,unlisted
+sweep1_annotation_current,4539,343.08085,7.036,Rosmarinic_acid,[M+H-H2O]+,0.794,12,False,Rosmarinic_acid [M-H2O+H]+,correct
+sweep1_annotation_current,4545,361.09139,7.045,Rosmarinic_acid,[M+H]+,0.955,35,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_current,4545,361.09139,7.045,Rosmarinic_acid,[M+H]+,0.83,,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_current,4661,383.07329,7.046,Rosmarinic_acid,[M+Na]+,0.987,6,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_current,4661,383.07329,7.046,Rosmarinic_acid,[M+Na]+,0.979,,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_current,4587,181.04936,7.048,Rosmarinic_acid,[M+2H]2+,0.912,35,False,Rosmarinic_acid [M+2H]2+,correct
+sweep1_annotation_current,4592,405.05535,7.051,Rosmarinic_acid,[M+2Na-H]+,0.927,6,False,,unlisted
+sweep1_annotation_current,4585,163.03883,7.053,Rosmarinic_acid,[M+H-C9H10O5]+,0.92,22,False,,unlisted
+sweep1_annotation_current,4585,163.03883,7.053,Rosmarinic_acid,[M+H-C9H10O5]+,0.886,,False,,unlisted
+sweep1_annotation_current,4662,743.15736,7.053,Rosmarinic_acid,[2M+Na]+,0.989,19,False,Rosmarinic_acid [2M+Na]+,correct
+sweep1_annotation_current,4662,743.15736,7.053,Rosmarinic_acid,[2M+Na]+,0.985,,False,Rosmarinic_acid [2M+Na]+,correct
+sweep1_annotation_current,4754,177.05446,7.204,7_Methoxycoumarin,[M+H]+,0.913,31,False,7_Methoxycoumarin [M+H]+,correct
+sweep1_annotation_current,5362,201.12718,7.605,Abscisic_acid,[M+H-CH2O2-H2O]+,0.99,,False,,unlisted
+sweep1_annotation_current,5362,201.12718,7.605,Abscisic_acid,[M+H-CH2O2-H2O]+,0.978,,False,,unlisted
+sweep1_annotation_current,5411,282.16943,7.605,Abscisic_acid,[M+NH4]+,0.991,78,False,Abscisic_acid [M+NH4]+,correct
+sweep1_annotation_current,5440,265.14309,7.605,Abscisic_acid,[M+H]+,0.984,114,False,Abscisic_acid [M+H]+,correct
+sweep1_annotation_current,5440,265.14309,7.605,Abscisic_acid,[M+H]+,0.975,,False,Abscisic_acid [M+H]+,correct
+sweep1_annotation_current,5340,551.26098,7.605,Abscisic_acid,[2M+Na]+,0.986,27,False,Abscisic_acid [2M+Na]+,correct
+sweep1_annotation_current,5340,551.26098,7.605,Abscisic_acid,[2M+Na]+,0.98,,False,Abscisic_acid [2M+Na]+,correct
+sweep1_annotation_current,5359,247.13259,7.605,Abscisic_acid,[M+H-H2O]+,0.981,140,False,Abscisic_acid [M-H2O+H]+,correct
+sweep1_annotation_current,5359,247.13259,7.605,Abscisic_acid,[M+H-H2O]+,0.957,,False,Abscisic_acid [M-H2O+H]+,correct
+sweep1_annotation_current,5390,211.1115,7.607,Abscisic_acid,[M+H-3H2O]+,0.983,22,False,Abscisic_acid [M-3H2O+H]+,correct
+sweep1_annotation_current,5390,211.1115,7.607,Abscisic_acid,[M+H-3H2O]+,0.98,,False,Abscisic_acid [M-3H2O+H]+,correct
+sweep1_annotation_current,5339,529.27889,7.61,Abscisic_acid,[2M+H]+,0.991,86,False,Abscisic_acid [2M+H]+,correct
+sweep1_annotation_current,5339,529.27889,7.61,Abscisic_acid,[2M+H]+,0.991,86,False,Abscisic_acid [2M+H]+,correct
+sweep1_annotation_current,7233,291.0624,8.726,Formononetin,[M+Na]+,0.781,16,False,Formononetin [M+Na]+,correct
+sweep1_annotation_current,7234,269.08053,8.728,Formononetin,[M+H]+,0.98,80,False,Formononetin [M+H]+,correct
+sweep1_annotation_current,7234,269.08053,8.728,Formononetin,[M+H]+,0.973,,False,Formononetin [M+H]+,correct
+sweep1_annotation_current,7235,559.13553,8.728,Formononetin,[2M+Na]+,0.989,9,False,Formononetin [2M+Na]+,correct
+sweep1_annotation_current,8212,593.2612,9.505,Piperine,[2M+Na]+,0.995,6,False,Piperine [2M+Na]+,correct
+sweep1_annotation_current,8212,593.2612,9.505,Piperine,[2M+Na]+,0.995,6,False,Piperine [2M+Na]+,correct
+sweep1_annotation_current,8226,286.14339,9.51,Piperine,[M+H]+,0.991,45,False,Piperine [M+H]+,correct
+sweep1_annotation_current,8226,286.14339,9.51,Piperine,[M+H]+,0.982,,False,Piperine [M+H]+,correct
+sweep1_annotation_current,8234,571.27933,9.519,Piperine,[2M+H]+,0.911,29,False,Piperine [2M+H]+,correct
+sweep1_annotation_current,8234,571.27933,9.519,Piperine,[2M+H]+,0.873,,False,Piperine [2M+H]+,correct
+sweep1_annotation_current,8418,571.27943,9.636,Piperine,[2M+H]+,0.895,29,False,Piperine [2M+H]+,correct
+sweep1_annotation_current,8418,571.27943,9.636,Piperine,[2M+H]+,0.864,,False,Piperine [2M+H]+,correct
+sweep1_annotation_current,9632,271.05989,10.516,Emodin,[M+H]+,0.986,41,False,Emodin [M+H]+,correct
+sweep1_annotation_current,9632,271.05989,10.516,Emodin,[M+H]+,0.962,,False,Emodin [M+H]+,correct
+sweep1_annotation_current,10546,205.19495,11.148,Nerolidol,[M+H-H2O]+,0.937,80,False,Nerolidol [M-H2O+H]+,correct
+sweep1_annotation_current,10546,205.19495,11.148,Nerolidol,[M+H-H2O]+,0.924,,False,Nerolidol [M-H2O+H]+,correct
+sweep1_annotation_current,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.972,104,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_current,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.953,,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_current,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.937,,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_current,10568,223.20545,11.156,Nerolidol,[M+H]+,0.918,44,False,Nerolidol [M+H]+,correct
+sweep1_annotation_current,10568,223.20545,11.156,Nerolidol,[M+H]+,0.918,44,False,Nerolidol [M+H]+,correct
+sweep1_annotation_current,10575,245.18727,11.164,Nerolidol,[M+Na]+,0.917,24,False,Nerolidol [M+Na]+,correct
+sweep1_annotation_open_rt,361,543.13153,0.675,Raffinose,[M+K]+,0.977,3,False,Raffinose [M+K]+,correct
+sweep1_annotation_open_rt,372,272.06495,0.677,Raffinose,[M+Ca]2+,0.968,56,False,Raffinose [M+Ca]2+,correct
+sweep1_annotation_open_rt,372,272.06495,0.677,Raffinose,[M+Ca]2+,0.956,,False,Raffinose [M+Ca]2+,correct
+sweep1_annotation_open_rt,375,505.17561,0.679,Raffinose,[M+H]+,0.999,15,False,Raffinose [M+H]+,correct
+sweep1_annotation_open_rt,377,1026.3704,0.679,Raffinose,[2M+NH4]+,0.979,12,False,,unlisted
+sweep1_annotation_open_rt,390,522.20234,0.68,Raffinose,[M+NH4]+,0.978,19,False,Raffinose [M+NH4]+,correct
+sweep1_annotation_open_rt,390,522.20234,0.68,Raffinose,[M+NH4]+,0.977,,False,Raffinose [M+NH4]+,correct
+sweep1_annotation_open_rt,386,1031.32534,0.68,Raffinose,[2M+Na]+,0.989,3,False,Raffinose [2M+Na]+,correct
+sweep1_annotation_open_rt,386,1031.32534,0.68,Raffinose,[2M+Na]+,0.982,,False,Raffinose [2M+Na]+,correct
+sweep1_annotation_open_rt,388,527.15763,0.681,Raffinose,[M+Na]+,0.995,8,False,Raffinose [M+Na]+,correct
+sweep1_annotation_open_rt,388,527.15763,0.681,Raffinose,[M+Na]+,0.995,8,False,Raffinose [M+Na]+,correct
+sweep1_annotation_open_rt,399,558.08688,0.684,Raffinose,[M+Fe-2H]+,0.977,28,False,,unlisted
+sweep1_annotation_open_rt,484,133.03172,0.732,Methionine,[M+H-NH3]+,0.968,32,False,,unlisted
+sweep1_annotation_open_rt,484,133.03172,0.732,Methionine,[M+H-NH3]+,0.963,,False,,unlisted
+sweep1_annotation_open_rt,481,150.05823,0.733,Methionine,[M+H]+,0.937,59,False,Methionine [M+H]+,correct
+sweep1_annotation_open_rt,481,150.05823,0.733,Methionine,[M+H]+,0.911,,False,Methionine [M+H]+,correct
+sweep1_annotation_open_rt,450,129.0181,0.757,Citric_acid,[M+H-CH2O2-H2O]+,0.911,,False,,unlisted
+sweep1_annotation_open_rt,450,129.0181,0.757,Citric_acid,[M+H-CH2O2-H2O]+,0.879,,False,,unlisted
+sweep1_annotation_open_rt,518,172.04005,0.763,Methionine,[M+Na]+,0.915,19,False,Methionine [M+Na]+,correct
+sweep1_annotation_open_rt,544,236.99797,0.797,Citric_acid,[M+2Na-H]+,0.455,4,False,Citric_acid [M-H+2Na]+,correct
+sweep1_annotation_open_rt,572,194.02213,0.798,Methionine,[M+2Na-H]+,0.868,9,False,Methionine [M-H+2Na]+,correct
+sweep1_annotation_open_rt,572,194.02213,0.798,Methionine,[M+2Na-H]+,0.746,,False,Methionine [M-H+2Na]+,correct
+sweep1_annotation_open_rt,551,407.0428,0.812,Citric_acid,[2M+Na]+,0.886,40,False,Citric_acid [2M+Na]+,correct
+sweep1_annotation_open_rt,452,193.0342,0.834,Citric_acid,[M+H]+,0.942,33,False,Citric_acid [M+H]+,correct
+sweep1_annotation_open_rt,452,193.0342,0.834,Citric_acid,[M+H]+,0.913,,False,Citric_acid [M+H]+,correct
+sweep1_annotation_open_rt,453,210.06073,0.844,Citric_acid,[M+NH4]+,0.956,18,False,Citric_acid [M+NH4]+,correct
+sweep1_annotation_open_rt,453,210.06073,0.844,Citric_acid,[M+NH4]+,0.928,,False,Citric_acid [M+NH4]+,correct
+sweep1_annotation_open_rt,591,175.02357,0.852,Citric_acid,[M+H-H2O]+,0.974,23,False,Citric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,591,175.02357,0.852,Citric_acid,[M+H-H2O]+,0.942,,False,Citric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,492,215.01606,0.854,Citric_acid,[M+Na]+,0.397,5,False,Citric_acid [M+Na]+,correct
+sweep1_annotation_open_rt,492,215.01606,0.854,Citric_acid,[M+Na]+,0.364,,False,Citric_acid [M+Na]+,correct
+sweep1_annotation_open_rt,606,129.01809,0.861,Citric_acid,[M+H-CH2O2-H2O]+,0.977,,False,,unlisted
+sweep1_annotation_open_rt,606,129.01809,0.861,Citric_acid,[M+H-CH2O2-H2O]+,0.958,,False,,unlisted
+sweep1_annotation_open_rt,677,139.0025,1.027,Citric_acid,[M+H-3H2O]+,0.983,46,False,Citric_acid [M-3H2O+H]+,correct
+sweep1_annotation_open_rt,677,139.0025,1.027,Citric_acid,[M+H-3H2O]+,0.909,,False,Citric_acid [M-3H2O+H]+,correct
+sweep1_annotation_open_rt,719,153.01811,1.163,Gallic_acid,[M+H-H2O]+,0.958,57,False,Gallic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,719,153.01811,1.163,Gallic_acid,[M+H-H2O]+,0.941,,False,Gallic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,713,171.02869,1.167,Gallic_acid,[M+H]+,0.929,38,False,Gallic_acid [M+H]+,correct
+sweep1_annotation_open_rt,1013,149.05961,1.653,Phenylalanine,[M+H-NH3]+,0.971,53,False,,unlisted
+sweep1_annotation_open_rt,1013,149.05961,1.653,Phenylalanine,[M+H-NH3]+,0.964,,False,,unlisted
+sweep1_annotation_open_rt,1011,166.08611,1.655,Phenylalanine,[M+H]+,0.994,39,False,Phenylalanine [M+H]+,correct
+sweep1_annotation_open_rt,1011,166.08611,1.655,Phenylalanine,[M+H]+,0.992,,False,Phenylalanine [M+H]+,correct
+sweep1_annotation_open_rt,1020,188.06802,1.667,Phenylalanine,[M+Na]+,0.775,8,False,Phenylalanine [M+Na]+,correct
+sweep1_annotation_open_rt,1020,188.06802,1.667,Phenylalanine,[M+Na]+,0.674,,False,Phenylalanine [M+Na]+,correct
+sweep1_annotation_open_rt,1025,210.04998,1.683,Phenylalanine,[M+2Na-H]+,0.684,6,False,Phenylalanine [M-H+2Na]+,correct
+sweep1_annotation_open_rt,1190,249.06076,2.875,L_Tryptophan,[M+2Na-H]+,0.855,11,False,L_Tryptophan [M-H+2Na]+,correct
+sweep1_annotation_open_rt,1190,249.06076,2.875,L_Tryptophan,[M+2Na-H]+,0.262,,False,L_Tryptophan [M-H+2Na]+,correct
+sweep1_annotation_open_rt,1210,409.18646,2.912,L_Tryptophan,[2M+H]+,0.996,9,False,L_Tryptophan [2M+H]+,correct
+sweep1_annotation_open_rt,1210,409.18646,2.912,L_Tryptophan,[2M+H]+,0.992,,False,L_Tryptophan [2M+H]+,correct
+sweep1_annotation_open_rt,1205,188.07045,2.916,L_Tryptophan,[M+H-NH3]+,0.996,19,False,,unlisted
+sweep1_annotation_open_rt,1207,205.097,2.918,L_Tryptophan,[M+H]+,0.99,31,False,L_Tryptophan [M+H]+,correct
+sweep1_annotation_open_rt,1206,227.07887,2.918,L_Tryptophan,[M+Na]+,0.979,6,False,L_Tryptophan [M+Na]+,correct
+sweep1_annotation_open_rt,1206,227.07887,2.918,L_Tryptophan,[M+Na]+,0.972,,False,L_Tryptophan [M+Na]+,correct
+sweep1_annotation_open_rt,2024,195.08747,5.248,Caffeine,[M+H]+,0.927,15,False,Caffeine [M+H]+,correct
+sweep1_annotation_open_rt,2024,195.08747,5.248,Caffeine,[M+H]+,0.919,,False,Caffeine [M+H]+,correct
+sweep1_annotation_open_rt,2642,147.04399,5.798,p_coumaric_acid,[M+H-H2O]+,0.964,5,False,p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,2660,165.05465,5.804,p_coumaric_acid,[M+H]+,0.837,59,False,p_coumaric_acid [M+H]+,correct
+sweep1_annotation_open_rt,2744,201.01566,5.886,Dihydroxycoumarin,[M+Na]+,0.653,4,False,,unlisted
+sweep1_annotation_open_rt,2744,201.01566,5.886,Dihydroxycoumarin,[M+Na]+,0.514,,False,,unlisted
+sweep1_annotation_open_rt,2740,379.04188,5.897,Dihydroxycoumarin,[2M+Na]+,0.961,4,False,Dihydroxycoumarin [2M+Na]+,correct
+sweep1_annotation_open_rt,2740,379.04188,5.897,Dihydroxycoumarin,[2M+Na]+,0.956,,False,Dihydroxycoumarin [2M+Na]+,correct
+sweep1_annotation_open_rt,2807,179.03371,5.921,Dihydroxycoumarin,[M+H]+,0.939,22,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_rt,2807,179.03371,5.921,Dihydroxycoumarin,[M+H]+,0.934,,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_rt,2936,165.05464,6.031,3_Coumaric_acid,[M+H]+,0.894,72,False,3_Coumaric_acid [M+H]+,correct
+sweep1_annotation_open_rt,2932,147.04397,6.033,3_Coumaric_acid,[M+H-H2O]+,0.8,9,False,p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,3032,201.0157,6.085,Dihydroxycoumarin,[M+Na]+,0.676,4,False,,unlisted
+sweep1_annotation_open_rt,3032,201.0157,6.085,Dihydroxycoumarin,[M+Na]+,0.521,,False,,unlisted
+sweep1_annotation_open_rt,3250,165.05463,6.28,3_Coumaric_acid,[M+H]+,0.894,76,False,,unlisted
+sweep1_annotation_open_rt,3307,283.13258,6.335,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.986,,False,,unlisted
+sweep1_annotation_open_rt,3307,283.13258,6.335,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.968,,False,,unlisted
+sweep1_annotation_open_rt,3310,329.13796,6.335,Gibberellic_acid,[M+H-H2O]+,0.969,210,False,Gibberellic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,3310,329.13796,6.335,Gibberellic_acid,[M+H-H2O]+,0.901,,False,Gibberellic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,3300,347.14842,6.337,Gibberellic_acid,[M+H]+,0.988,73,False,Gibberellic_acid [M+H]+,correct
+sweep1_annotation_open_rt,3300,347.14842,6.337,Gibberellic_acid,[M+H]+,0.967,,False,Gibberellic_acid [M+H]+,correct
+sweep1_annotation_open_rt,3269,715.27152,6.341,Gibberellic_acid,[2M+Na]+,0.999,4,False,Gibberellic_acid [2M+Na]+,correct
+sweep1_annotation_open_rt,3269,715.27152,6.341,Gibberellic_acid,[2M+Na]+,0.994,,False,Gibberellic_acid [2M+Na]+,correct
+sweep1_annotation_open_rt,3358,364.17496,6.345,Gibberellic_acid,[M+NH4]+,0.984,94,False,Gibberellic_acid [M+NH4]+,correct
+sweep1_annotation_open_rt,3358,364.17496,6.345,Gibberellic_acid,[M+NH4]+,0.978,,False,Gibberellic_acid [M+NH4]+,correct
+sweep1_annotation_open_rt,3336,369.13039,6.352,Gibberellic_acid,[M+Na]+,0.8,2,False,Gibberellic_acid [M+Na]+,correct
+sweep1_annotation_open_rt,3551,176.07049,6.474,Indole_3_acetic_acid,[M+H]+,0.372,14,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_rt,3551,176.07049,6.474,Indole_3_acetic_acid,[M+H]+,0.154,,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_rt,3760,175.06275,6.597,Indole_3_acetic_acid,[M-e]+,0.984,25,False,Indole_3_acetic_acid [M-e]+,correct
+sweep1_annotation_open_rt,3766,176.07047,6.601,Indole_3_acetic_acid,[M+H]+,0.967,33,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_rt,3766,176.07047,6.601,Indole_3_acetic_acid,[M+H]+,0.899,,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_rt,3769,198.05243,6.601,Indole_3_acetic_acid,[M+Na]+,0.856,4,False,Indole_3_acetic_acid [M+Na]+,correct
+sweep1_annotation_open_rt,3769,198.05243,6.601,Indole_3_acetic_acid,[M+Na]+,0.225,,False,Indole_3_acetic_acid [M+Na]+,correct
+sweep1_annotation_open_rt,3773,220.03435,6.602,Indole_3_acetic_acid,[M+2Na-H]+,0.343,4,False,Indole_3_acetic_acid [M-H+2Na]+,correct
+sweep1_annotation_open_rt,3715,351.13362,6.602,Indole_3_acetic_acid,[2M+H]+,0.991,52,False,Indole_3_acetic_acid [2M+H]+,correct
+sweep1_annotation_open_rt,3911,139.03895,6.717,Salicylic_acid,[M+H]+,0.984,35,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_open_rt,3911,139.03895,6.717,Salicylic_acid,[M+H]+,0.974,,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_open_rt,4015,121.02833,6.738,Salicylic_acid,[M+H-H2O]+,0.944,33,False,Salicylic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,4201,139.03893,6.835,Salicylic_acid,[M+H]+,0.918,35,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_open_rt,4201,139.03893,6.835,Salicylic_acid,[M+H]+,0.901,,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_open_rt,4215,163.03885,6.887,Rosmarinic_acid,[M+H-C9H10O5]+,0.984,24,False,,unlisted
+sweep1_annotation_open_rt,4215,163.03885,6.887,Rosmarinic_acid,[M+H-C9H10O5]+,0.978,,False,,unlisted
+sweep1_annotation_open_rt,4250,361.09147,6.894,Rosmarinic_acid,[M+H]+,0.96,31,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_open_rt,4250,361.09147,6.894,Rosmarinic_acid,[M+H]+,0.727,,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_open_rt,4260,405.05535,6.898,Rosmarinic_acid,[M+2Na-H]+,0.914,3,False,,unlisted
+sweep1_annotation_open_rt,4251,378.11807,6.902,Rosmarinic_acid,[M+NH4]+,0.867,20,False,Rosmarinic_acid [M+NH4]+,correct
+sweep1_annotation_open_rt,4193,383.07329,6.908,Rosmarinic_acid,[M+Na]+,0.972,6,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_open_rt,4193,383.07329,6.908,Rosmarinic_acid,[M+Na]+,0.965,,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_open_rt,4346,181.04937,6.912,Rosmarinic_acid,[M+2H]2+,0.902,33,False,Rosmarinic_acid [M+2H]2+,correct
+sweep1_annotation_open_rt,4653,383.14608,6.989,Lariciresinol,[M+Na]+,0.336,2,False,,unlisted
+sweep1_annotation_open_rt,4532,219.1014,7.03,Lariciresinol,[M+H-C7H10O3]+,0.968,61,False,Lariciresinol [M-C7H10O3+H]+,correct
+sweep1_annotation_open_rt,4553,743.30271,7.036,Lariciresinol,[2M+Na]+,0.997,3,False,,unlisted
+sweep1_annotation_open_rt,4563,721.32078,7.036,Lariciresinol,[2M+H]+,0.99,36,False,,unlisted
+sweep1_annotation_open_rt,4539,343.08085,7.036,Rosmarinic_acid,[M+H-H2O]+,0.794,12,False,Rosmarinic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,4545,361.09139,7.045,Rosmarinic_acid,[M+H]+,0.955,35,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_open_rt,4545,361.09139,7.045,Rosmarinic_acid,[M+H]+,0.83,,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_open_rt,4661,383.07329,7.046,Rosmarinic_acid,[M+Na]+,0.987,6,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_open_rt,4661,383.07329,7.046,Rosmarinic_acid,[M+Na]+,0.979,,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_open_rt,4587,181.04936,7.048,Rosmarinic_acid,[M+2H]2+,0.912,35,False,Rosmarinic_acid [M+2H]2+,correct
+sweep1_annotation_open_rt,4592,405.05535,7.051,Rosmarinic_acid,[M+2Na-H]+,0.927,6,False,,unlisted
+sweep1_annotation_open_rt,4585,163.03883,7.053,Rosmarinic_acid,[M+H-C9H10O5]+,0.92,22,False,,unlisted
+sweep1_annotation_open_rt,4585,163.03883,7.053,Rosmarinic_acid,[M+H-C9H10O5]+,0.886,,False,,unlisted
+sweep1_annotation_open_rt,4662,743.15736,7.053,Rosmarinic_acid,[2M+Na]+,0.989,19,False,Rosmarinic_acid [2M+Na]+,correct
+sweep1_annotation_open_rt,4662,743.15736,7.053,Rosmarinic_acid,[2M+Na]+,0.985,,False,Rosmarinic_acid [2M+Na]+,correct
+sweep1_annotation_open_rt,4754,177.05446,7.204,7_Methoxycoumarin,[M+H]+,0.913,31,False,7_Methoxycoumarin [M+H]+,correct
+sweep1_annotation_open_rt,4798,199.03637,7.229,7_Methoxycoumarin,[M+Na]+,0.229,2,False,,unlisted
+sweep1_annotation_open_rt,5325,309.10694,7.602,Abscisic_acid,[M+2Na-H]+,0.858,3,False,,unlisted
+sweep1_annotation_open_rt,5362,201.12718,7.605,Abscisic_acid,[M+H-CH2O2-H2O]+,0.99,,False,,unlisted
+sweep1_annotation_open_rt,5362,201.12718,7.605,Abscisic_acid,[M+H-CH2O2-H2O]+,0.978,,False,,unlisted
+sweep1_annotation_open_rt,5411,282.16943,7.605,Abscisic_acid,[M+NH4]+,0.991,78,False,Abscisic_acid [M+NH4]+,correct
+sweep1_annotation_open_rt,5440,265.14309,7.605,Abscisic_acid,[M+H]+,0.984,114,False,Abscisic_acid [M+H]+,correct
+sweep1_annotation_open_rt,5440,265.14309,7.605,Abscisic_acid,[M+H]+,0.975,,False,Abscisic_acid [M+H]+,correct
+sweep1_annotation_open_rt,5340,551.26098,7.605,Abscisic_acid,[2M+Na]+,0.986,27,False,Abscisic_acid [2M+Na]+,correct
+sweep1_annotation_open_rt,5340,551.26098,7.605,Abscisic_acid,[2M+Na]+,0.98,,False,Abscisic_acid [2M+Na]+,correct
+sweep1_annotation_open_rt,5359,247.13259,7.605,Abscisic_acid,[M+H-H2O]+,0.981,140,False,Abscisic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,5359,247.13259,7.605,Abscisic_acid,[M+H-H2O]+,0.957,,False,Abscisic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_rt,5360,287.12501,7.605,Abscisic_acid,[M+Na]+,0.686,26,False,Abscisic_acid [M+Na]+,correct
+sweep1_annotation_open_rt,5390,211.1115,7.607,Abscisic_acid,[M+H-3H2O]+,0.983,22,False,Abscisic_acid [M-3H2O+H]+,correct
+sweep1_annotation_open_rt,5390,211.1115,7.607,Abscisic_acid,[M+H-3H2O]+,0.98,,False,Abscisic_acid [M-3H2O+H]+,correct
+sweep1_annotation_open_rt,5339,529.27889,7.61,Abscisic_acid,[2M+H]+,0.991,86,False,Abscisic_acid [2M+H]+,correct
+sweep1_annotation_open_rt,5339,529.27889,7.61,Abscisic_acid,[2M+H]+,0.991,86,False,Abscisic_acid [2M+H]+,correct
+sweep1_annotation_open_rt,7228,307.0363,8.726,Formononetin,[M+K]+,0.272,2,False,,unlisted
+sweep1_annotation_open_rt,7233,291.0624,8.726,Formononetin,[M+Na]+,0.781,16,False,Formononetin [M+Na]+,correct
+sweep1_annotation_open_rt,7234,269.08053,8.728,Formononetin,[M+H]+,0.98,80,False,Formononetin [M+H]+,correct
+sweep1_annotation_open_rt,7234,269.08053,8.728,Formononetin,[M+H]+,0.973,,False,Formononetin [M+H]+,correct
+sweep1_annotation_open_rt,7235,559.13553,8.728,Formononetin,[2M+Na]+,0.994,3,False,Formononetin [2M+Na]+,correct
+sweep1_annotation_open_rt,7235,559.13553,8.728,Formononetin,[2M+Na]+,0.989,,False,Formononetin [2M+Na]+,correct
+sweep1_annotation_open_rt,8212,593.2612,9.505,Piperine,[2M+Na]+,0.995,6,False,Piperine [2M+Na]+,correct
+sweep1_annotation_open_rt,8212,593.2612,9.505,Piperine,[2M+Na]+,0.995,6,False,Piperine [2M+Na]+,correct
+sweep1_annotation_open_rt,8226,286.14339,9.51,Piperine,[M+H]+,0.991,45,False,Piperine [M+H]+,correct
+sweep1_annotation_open_rt,8226,286.14339,9.51,Piperine,[M+H]+,0.982,,False,Piperine [M+H]+,correct
+sweep1_annotation_open_rt,8234,571.27933,9.519,Piperine,[2M+H]+,0.911,29,False,Piperine [2M+H]+,correct
+sweep1_annotation_open_rt,8234,571.27933,9.519,Piperine,[2M+H]+,0.873,,False,Piperine [2M+H]+,correct
+sweep1_annotation_open_rt,8418,571.27943,9.636,Piperine,[2M+H]+,0.895,29,False,Piperine [2M+H]+,correct
+sweep1_annotation_open_rt,8418,571.27943,9.636,Piperine,[2M+H]+,0.864,,False,Piperine [2M+H]+,correct
+sweep1_annotation_open_rt,9632,271.05989,10.516,Emodin,[M+H]+,0.986,41,False,Emodin [M+H]+,correct
+sweep1_annotation_open_rt,9632,271.05989,10.516,Emodin,[M+H]+,0.962,,False,Emodin [M+H]+,correct
+sweep1_annotation_open_rt,10546,205.19495,11.148,Nerolidol,[M+H-H2O]+,0.937,80,False,Nerolidol [M-H2O+H]+,correct
+sweep1_annotation_open_rt,10546,205.19495,11.148,Nerolidol,[M+H-H2O]+,0.924,,False,Nerolidol [M-H2O+H]+,correct
+sweep1_annotation_open_rt,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.972,104,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_open_rt,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.953,,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_open_rt,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.937,,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_open_rt,10568,223.20545,11.156,Nerolidol,[M+H]+,0.918,44,False,Nerolidol [M+H]+,correct
+sweep1_annotation_open_rt,10568,223.20545,11.156,Nerolidol,[M+H]+,0.918,44,False,Nerolidol [M+H]+,correct
+sweep1_annotation_open_rt,10575,245.18727,11.164,Nerolidol,[M+Na]+,0.917,24,False,Nerolidol [M+Na]+,correct
+sweep1_annotation_open_nort,186,247.13262,0.533,Abscisic_acid,[M+H-H2O]+,0.861,13,False,,wrong
+sweep1_annotation_open_nort,186,247.13262,0.533,Abscisic_acid,[M+H-H2O]+,0.843,,False,,wrong
+sweep1_annotation_open_nort,183,165.05475,0.535,3_Coumaric_acid,[M+H]+,0.881,30,False,,wrong
+sweep1_annotation_open_nort,183,165.05475,0.535,p_coumaric_acid,[M+H]+,0.847,,False,,wrong
+sweep1_annotation_open_nort,148,139.03901,0.54,Salicylic_acid,[M+H]+,0.887,19,False,,wrong
+sweep1_annotation_open_nort,148,139.03901,0.54,Salicylic_acid,[M+H]+,0.854,,False,,wrong
+sweep1_annotation_open_nort,142,269.08047,0.543,Formononetin,[M+H]+,0.583,2,False,,wrong
+sweep1_annotation_open_nort,142,269.08047,0.543,Formononetin,[M+H]+,0.574,,False,,wrong
+sweep1_annotation_open_nort,196,147.04406,0.546,p_coumaric_acid,[M+H-H2O]+,0.734,5,False,,wrong
+sweep1_annotation_open_nort,196,147.04406,0.546,3_Coumaric_acid,[M+H-H2O]+,0.714,,False,,wrong
+sweep1_annotation_open_nort,158,149.05985,0.548,Phenylalanine,[M+H-NH3]+,0.578,20,False,,wrong
+sweep1_annotation_open_nort,158,149.05985,0.548,Phenylalanine,[M+H-NH3]+,0.561,,False,,wrong
+sweep1_annotation_open_nort,361,543.13153,0.675,Raffinose,[M+K]+,0.977,3,False,Raffinose [M+K]+,correct
+sweep1_annotation_open_nort,372,272.06495,0.677,Raffinose,[M+Ca]2+,0.968,56,False,Raffinose [M+Ca]2+,correct
+sweep1_annotation_open_nort,372,272.06495,0.677,Raffinose,[M+Ca]2+,0.956,,False,Raffinose [M+Ca]2+,correct
+sweep1_annotation_open_nort,375,505.17561,0.679,Raffinose,[M+H]+,0.999,15,False,Raffinose [M+H]+,correct
+sweep1_annotation_open_nort,377,1026.3704,0.679,Raffinose,[2M+NH4]+,0.979,12,False,,unlisted
+sweep1_annotation_open_nort,390,522.20234,0.68,Raffinose,[M+NH4]+,0.978,19,False,Raffinose [M+NH4]+,correct
+sweep1_annotation_open_nort,390,522.20234,0.68,Raffinose,[M+NH4]+,0.977,,False,Raffinose [M+NH4]+,correct
+sweep1_annotation_open_nort,386,1031.32534,0.68,Raffinose,[2M+Na]+,0.989,3,False,Raffinose [2M+Na]+,correct
+sweep1_annotation_open_nort,386,1031.32534,0.68,Raffinose,[2M+Na]+,0.982,,False,Raffinose [2M+Na]+,correct
+sweep1_annotation_open_nort,388,527.15763,0.681,Raffinose,[M+Na]+,0.995,8,False,Raffinose [M+Na]+,correct
+sweep1_annotation_open_nort,388,527.15763,0.681,Raffinose,[M+Na]+,0.995,8,False,Raffinose [M+Na]+,correct
+sweep1_annotation_open_nort,399,558.08688,0.684,Raffinose,[M+Fe-2H]+,0.977,28,False,,unlisted
+sweep1_annotation_open_nort,484,133.03172,0.732,Methionine,[M+H-NH3]+,0.968,32,False,,unlisted
+sweep1_annotation_open_nort,484,133.03172,0.732,Methionine,[M+H-NH3]+,0.963,,False,,unlisted
+sweep1_annotation_open_nort,481,150.05823,0.733,Methionine,[M+H]+,0.937,59,False,Methionine [M+H]+,correct
+sweep1_annotation_open_nort,481,150.05823,0.733,Methionine,[M+H]+,0.911,,False,Methionine [M+H]+,correct
+sweep1_annotation_open_nort,450,129.0181,0.757,Citric_acid,[M+H-CH2O2-H2O]+,0.911,,False,,unlisted
+sweep1_annotation_open_nort,450,129.0181,0.757,Citric_acid,[M+H-CH2O2-H2O]+,0.879,,False,,unlisted
+sweep1_annotation_open_nort,518,172.04005,0.763,Methionine,[M+Na]+,0.915,19,False,Methionine [M+Na]+,correct
+sweep1_annotation_open_nort,544,236.99797,0.797,Citric_acid,[M+2Na-H]+,0.455,4,False,Citric_acid [M-H+2Na]+,correct
+sweep1_annotation_open_nort,572,194.02213,0.798,Methionine,[M+2Na-H]+,0.868,9,False,Methionine [M-H+2Na]+,correct
+sweep1_annotation_open_nort,572,194.02213,0.798,Methionine,[M+2Na-H]+,0.746,,False,Methionine [M-H+2Na]+,correct
+sweep1_annotation_open_nort,551,407.0428,0.812,Citric_acid,[2M+Na]+,0.886,40,False,Citric_acid [2M+Na]+,correct
+sweep1_annotation_open_nort,452,193.0342,0.834,Citric_acid,[M+H]+,0.942,33,False,Citric_acid [M+H]+,correct
+sweep1_annotation_open_nort,452,193.0342,0.834,Citric_acid,[M+H]+,0.913,,False,Citric_acid [M+H]+,correct
+sweep1_annotation_open_nort,453,210.06073,0.844,Citric_acid,[M+NH4]+,0.956,18,False,Citric_acid [M+NH4]+,correct
+sweep1_annotation_open_nort,453,210.06073,0.844,Citric_acid,[M+NH4]+,0.928,,False,Citric_acid [M+NH4]+,correct
+sweep1_annotation_open_nort,591,175.02357,0.852,Citric_acid,[M+H-H2O]+,0.974,23,False,Citric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,591,175.02357,0.852,Citric_acid,[M+H-H2O]+,0.942,,False,Citric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,492,215.01606,0.854,Citric_acid,[M+Na]+,0.397,5,False,Citric_acid [M+Na]+,correct
+sweep1_annotation_open_nort,492,215.01606,0.854,Citric_acid,[M+Na]+,0.364,,False,Citric_acid [M+Na]+,correct
+sweep1_annotation_open_nort,606,129.01809,0.861,Citric_acid,[M+H-CH2O2-H2O]+,0.977,,False,,unlisted
+sweep1_annotation_open_nort,606,129.01809,0.861,Citric_acid,[M+H-CH2O2-H2O]+,0.958,,False,,unlisted
+sweep1_annotation_open_nort,581,171.02867,0.874,Gallic_acid,[M+H]+,0.159,8,False,,wrong
+sweep1_annotation_open_nort,639,198.05269,0.922,Indole_3_acetic_acid,[M+Na]+,0.029,1,False,,wrong
+sweep1_annotation_open_nort,677,139.0025,1.027,Citric_acid,[M+H-3H2O]+,0.983,46,False,Citric_acid [M-3H2O+H]+,correct
+sweep1_annotation_open_nort,677,139.0025,1.027,Citric_acid,[M+H-3H2O]+,0.909,,False,Citric_acid [M-3H2O+H]+,correct
+sweep1_annotation_open_nort,778,527.15813,1.136,Raffinose,[M+Na]+,0.983,1,False,,wrong
+sweep1_annotation_open_nort,778,527.15813,1.136,Raffinose,[M+Na]+,0.982,,False,,wrong
+sweep1_annotation_open_nort,719,153.01811,1.163,Gallic_acid,[M+H-H2O]+,0.958,57,False,Gallic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,719,153.01811,1.163,Gallic_acid,[M+H-H2O]+,0.941,,False,Gallic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,713,171.02869,1.167,Gallic_acid,[M+H]+,0.929,38,False,Gallic_acid [M+H]+,correct
+sweep1_annotation_open_nort,828,150.0583,1.215,Methionine,[M+H]+,0.489,29,False,,wrong
+sweep1_annotation_open_nort,828,150.0583,1.215,Methionine,[M+H]+,0.426,,False,,wrong
+sweep1_annotation_open_nort,942,175.02362,1.458,Citric_acid,[M+H-H2O]+,0.94,14,False,,wrong
+sweep1_annotation_open_nort,942,175.02362,1.458,Citric_acid,[M+H-H2O]+,0.854,,False,,wrong
+sweep1_annotation_open_nort,932,171.02862,1.464,Gallic_acid,[M+H]+,0.653,48,False,,wrong
+sweep1_annotation_open_nort,934,129.01807,1.484,Citric_acid,[M+H-CH2O2-H2O]+,0.974,,False,,wrong
+sweep1_annotation_open_nort,934,129.01807,1.484,Citric_acid,[M+H-CH2O2-H2O]+,0.948,,False,,wrong
+sweep1_annotation_open_nort,950,139.00247,1.493,Citric_acid,[M+H-3H2O]+,0.98,44,False,,wrong
+sweep1_annotation_open_nort,950,139.00247,1.493,Citric_acid,[M+H-3H2O]+,0.88,,False,,wrong
+sweep1_annotation_open_nort,1013,149.05961,1.653,Phenylalanine,[M+H-NH3]+,0.971,53,False,,unlisted
+sweep1_annotation_open_nort,1013,149.05961,1.653,Phenylalanine,[M+H-NH3]+,0.964,,False,,unlisted
+sweep1_annotation_open_nort,1011,166.08611,1.655,Phenylalanine,[M+H]+,0.994,39,False,Phenylalanine [M+H]+,correct
+sweep1_annotation_open_nort,1011,166.08611,1.655,Phenylalanine,[M+H]+,0.992,,False,Phenylalanine [M+H]+,correct
+sweep1_annotation_open_nort,1020,188.06802,1.667,Phenylalanine,[M+Na]+,0.775,8,False,Phenylalanine [M+Na]+,correct
+sweep1_annotation_open_nort,1020,188.06802,1.667,Phenylalanine,[M+Na]+,0.674,,False,Phenylalanine [M+Na]+,correct
+sweep1_annotation_open_nort,1025,210.04998,1.683,Phenylalanine,[M+2Na-H]+,0.684,6,False,Phenylalanine [M-H+2Na]+,correct
+sweep1_annotation_open_nort,1054,235.21642,1.84,Sparteine,[M+H]+,0.969,3,False,,wrong
+sweep1_annotation_open_nort,1136,188.06846,2.356,Phenylalanine,[M+Na]+,0.118,8,False,,wrong
+sweep1_annotation_open_nort,1136,188.06846,2.356,Phenylalanine,[M+Na]+,0.071,,False,,wrong
+sweep1_annotation_open_nort,1141,166.08626,2.398,Phenylalanine,[M+H]+,0.996,29,False,,wrong
+sweep1_annotation_open_nort,1141,166.08626,2.398,Phenylalanine,[M+H]+,0.993,,False,,wrong
+sweep1_annotation_open_nort,1137,149.05976,2.417,Phenylalanine,[M+H-NH3]+,0.956,38,False,,wrong
+sweep1_annotation_open_nort,1137,149.05976,2.417,Phenylalanine,[M+H-NH3]+,0.955,,False,,wrong
+sweep1_annotation_open_nort,1153,171.02887,2.515,Gallic_acid,[M+H]+,0.23,19,False,,wrong
+sweep1_annotation_open_nort,1152,139.00262,2.516,Citric_acid,[M+H-3H2O]+,0.952,40,False,,wrong
+sweep1_annotation_open_nort,1152,139.00262,2.516,Citric_acid,[M+H-3H2O]+,0.888,,False,,wrong
+sweep1_annotation_open_nort,1177,129.01824,2.737,Citric_acid,[M+H-CH2O2-H2O]+,0.881,,False,,wrong
+sweep1_annotation_open_nort,1177,129.01824,2.737,Citric_acid,[M+H-CH2O2-H2O]+,0.855,,False,,wrong
+sweep1_annotation_open_nort,1190,249.06076,2.875,L_Tryptophan,[M+2Na-H]+,0.855,11,False,L_Tryptophan [M-H+2Na]+,correct
+sweep1_annotation_open_nort,1190,249.06076,2.875,L_Tryptophan,[M+2Na-H]+,0.262,,False,L_Tryptophan [M-H+2Na]+,correct
+sweep1_annotation_open_nort,1210,409.18646,2.912,L_Tryptophan,[2M+H]+,0.996,9,False,L_Tryptophan [2M+H]+,correct
+sweep1_annotation_open_nort,1210,409.18646,2.912,L_Tryptophan,[2M+H]+,0.992,,False,L_Tryptophan [2M+H]+,correct
+sweep1_annotation_open_nort,1205,188.07045,2.916,L_Tryptophan,[M+H-NH3]+,0.996,19,False,,unlisted
+sweep1_annotation_open_nort,1207,205.097,2.918,L_Tryptophan,[M+H]+,0.99,31,False,L_Tryptophan [M+H]+,correct
+sweep1_annotation_open_nort,1206,227.07887,2.918,L_Tryptophan,[M+Na]+,0.979,6,False,L_Tryptophan [M+Na]+,correct
+sweep1_annotation_open_nort,1206,227.07887,2.918,L_Tryptophan,[M+Na]+,0.972,,False,L_Tryptophan [M+Na]+,correct
+sweep1_annotation_open_nort,1255,139.03892,3.291,Salicylic_acid,[M+H]+,0.289,25,False,,wrong
+sweep1_annotation_open_nort,1255,139.03892,3.291,Salicylic_acid,[M+H]+,0.215,,False,,wrong
+sweep1_annotation_open_nort,1267,227.07903,3.324,L_Tryptophan,[M+Na]+,0.965,6,False,,wrong
+sweep1_annotation_open_nort,1267,227.07903,3.324,L_Tryptophan,[M+Na]+,0.956,,False,,wrong
+sweep1_annotation_open_nort,1273,188.07052,3.326,L_Tryptophan,[M+H-NH3]+,0.997,19,False,,wrong
+sweep1_annotation_open_nort,1264,249.06091,3.329,L_Tryptophan,[M+2Na-H]+,0.841,11,False,,wrong
+sweep1_annotation_open_nort,1264,249.06091,3.329,L_Tryptophan,[M+2Na-H]+,0.172,,False,,wrong
+sweep1_annotation_open_nort,1262,409.1866,3.33,L_Tryptophan,[2M+H]+,0.996,9,False,,wrong
+sweep1_annotation_open_nort,1262,409.1866,3.33,L_Tryptophan,[2M+H]+,0.994,,False,,wrong
+sweep1_annotation_open_nort,1281,205.09707,3.343,L_Tryptophan,[M+H]+,0.986,27,False,,wrong
+sweep1_annotation_open_nort,1315,139.00252,3.833,Citric_acid,[M+H-3H2O]+,0.976,44,False,,wrong
+sweep1_annotation_open_nort,1315,139.00252,3.833,Citric_acid,[M+H-3H2O]+,0.882,,False,,wrong
+sweep1_annotation_open_nort,1318,171.02871,3.833,Gallic_acid,[M+H]+,0.232,33,False,,wrong
+sweep1_annotation_open_nort,1313,129.01809,3.856,Citric_acid,[M+H-CH2O2-H2O]+,0.875,,False,,wrong
+sweep1_annotation_open_nort,1313,129.01809,3.856,Citric_acid,[M+H-CH2O2-H2O]+,0.846,,False,,wrong
+sweep1_annotation_open_nort,1339,153.01813,3.864,Gallic_acid,[M+H-H2O]+,0.831,42,False,,wrong
+sweep1_annotation_open_nort,1339,153.01813,3.864,Gallic_acid,[M+H-H2O]+,0.729,,False,,wrong
+sweep1_annotation_open_nort,1449,171.0287,4.21,Gallic_acid,[M+H]+,0.149,8,False,,wrong
+sweep1_annotation_open_nort,1486,129.01809,4.231,Citric_acid,[M+H-CH2O2-H2O]+,0.958,,False,,wrong
+sweep1_annotation_open_nort,1486,129.01809,4.231,Citric_acid,[M+H-CH2O2-H2O]+,0.949,,False,,wrong
+sweep1_annotation_open_nort,1499,153.01809,4.236,Gallic_acid,[M+H-H2O]+,0.85,49,False,,wrong
+sweep1_annotation_open_nort,1499,153.01809,4.236,Gallic_acid,[M+H-H2O]+,0.731,,False,,wrong
+sweep1_annotation_open_nort,1557,527.1576,4.41,Raffinose,[M+Na]+,0.983,1,False,,wrong
+sweep1_annotation_open_nort,1557,527.1576,4.41,Raffinose,[M+Na]+,0.982,,False,,wrong
+sweep1_annotation_open_nort,1625,227.07907,4.558,L_Tryptophan,[M+Na]+,0.982,5,False,,wrong
+sweep1_annotation_open_nort,1625,227.07907,4.558,L_Tryptophan,[M+Na]+,0.982,5,False,,wrong
+sweep1_annotation_open_nort,1623,188.07053,4.574,L_Tryptophan,[M+H-NH3]+,0.996,18,False,,wrong
+sweep1_annotation_open_nort,1636,205.09709,4.591,L_Tryptophan,[M+H]+,0.986,23,False,,wrong
+sweep1_annotation_open_nort,1626,249.06098,4.615,L_Tryptophan,[M+2Na-H]+,0.413,6,False,,wrong
+sweep1_annotation_open_nort,1626,249.06098,4.615,L_Tryptophan,[M+2Na-H]+,0.199,,False,,wrong
+sweep1_annotation_open_nort,1695,166.08632,4.683,Phenylalanine,[M+H]+,0.068,11,False,,wrong
+sweep1_annotation_open_nort,1695,166.08632,4.683,Phenylalanine,[M+H]+,0.065,,False,,wrong
+sweep1_annotation_open_nort,1703,139.03899,4.743,Salicylic_acid,[M+H]+,0.357,28,False,,wrong
+sweep1_annotation_open_nort,1703,139.03899,4.743,Salicylic_acid,[M+H]+,0.282,,False,,wrong
+sweep1_annotation_open_nort,1747,201.01585,4.839,Dihydroxycoumarin,[M+Na]+,0.602,4,False,,wrong
+sweep1_annotation_open_nort,1747,201.01585,4.839,Dihydroxycoumarin,[M+Na]+,0.577,,False,,wrong
+sweep1_annotation_open_nort,1759,153.01832,4.84,Gallic_acid,[M+H-H2O]+,0.829,35,False,,wrong
+sweep1_annotation_open_nort,1759,153.01832,4.84,Gallic_acid,[M+H-H2O]+,0.733,,False,,wrong
+sweep1_annotation_open_nort,1792,181.04955,4.888,Rosmarinic_acid,[M+2H]2+,0.737,21,False,,wrong
+sweep1_annotation_open_nort,1892,171.02895,4.99,Gallic_acid,[M+H]+,0.165,18,False,,wrong
+sweep1_annotation_open_nort,1851,347.14874,5.003,Gibberellic_acid,[M+H]+,0.718,4,False,,wrong
+sweep1_annotation_open_nort,1851,347.14874,5.003,Gibberellic_acid,[M+H]+,0.629,,False,,wrong
+sweep1_annotation_open_nort,1849,329.13819,5.008,Gibberellic_acid,[M+H-H2O]+,0.119,2,False,,wrong
+sweep1_annotation_open_nort,1849,329.13819,5.008,Gibberellic_acid,[M+H-H2O]+,0.112,,False,,wrong
+sweep1_annotation_open_nort,1890,139.00266,5.016,Citric_acid,[M+H-3H2O]+,0.965,42,False,,wrong
+sweep1_annotation_open_nort,1890,139.00266,5.016,Citric_acid,[M+H-3H2O]+,0.827,,False,,wrong
+sweep1_annotation_open_nort,1910,179.0338,5.091,Dihydroxycoumarin,[M+H]+,0.148,23,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,1910,179.0338,5.091,Dihydroxycoumarin,[M+H]+,0.138,,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,1977,176.07048,5.188,Indole_3_acetic_acid,[M+H]+,0.34,21,False,,wrong
+sweep1_annotation_open_nort,1977,176.07048,5.188,Indole_3_acetic_acid,[M+H]+,0.145,,False,,wrong
+sweep1_annotation_open_nort,2030,179.0338,5.204,Dihydroxycoumarin,[M+H]+,0.128,15,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,2030,179.0338,5.204,Dihydroxycoumarin,[M+H]+,0.116,,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,2024,195.08747,5.248,Caffeine,[M+H]+,0.927,15,False,Caffeine [M+H]+,correct
+sweep1_annotation_open_nort,2024,195.08747,5.248,Caffeine,[M+H]+,0.919,,False,Caffeine [M+H]+,correct
+sweep1_annotation_open_nort,2095,219.10151,5.277,Lariciresinol,[M+H-C7H10O3]+,0.516,38,False,,wrong
+sweep1_annotation_open_nort,2135,129.01825,5.374,Citric_acid,[M+H-CH2O2-H2O]+,0.966,,False,,wrong
+sweep1_annotation_open_nort,2135,129.01825,5.374,Citric_acid,[M+H-CH2O2-H2O]+,0.934,,False,,wrong
+sweep1_annotation_open_nort,2237,176.0705,5.413,Indole_3_acetic_acid,[M+H]+,0.373,21,False,,wrong
+sweep1_annotation_open_nort,2237,176.0705,5.413,Indole_3_acetic_acid,[M+H]+,0.206,,False,,wrong
+sweep1_annotation_open_nort,2253,153.01816,5.486,Gallic_acid,[M+H-H2O]+,0.783,44,False,,wrong
+sweep1_annotation_open_nort,2253,153.01816,5.486,Gallic_acid,[M+H-H2O]+,0.69,,False,,wrong
+sweep1_annotation_open_nort,2277,364.17506,5.53,Gibberellic_acid,[M+NH4]+,0.992,49,False,,wrong
+sweep1_annotation_open_nort,2277,364.17506,5.53,Gibberellic_acid,[M+NH4]+,0.985,,False,,wrong
+sweep1_annotation_open_nort,2306,283.13266,5.531,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.983,,False,,wrong
+sweep1_annotation_open_nort,2306,283.13266,5.531,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.98,,False,,wrong
+sweep1_annotation_open_nort,2298,369.13048,5.531,Gibberellic_acid,[M+Na]+,0.995,2,False,Gibberellic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,2309,715.27182,5.532,Gibberellic_acid,[2M+Na]+,0.99,3,False,,wrong
+sweep1_annotation_open_nort,2309,715.27182,5.532,Gibberellic_acid,[2M+Na]+,0.986,,False,,wrong
+sweep1_annotation_open_nort,2337,329.13808,5.548,Gibberellic_acid,[M+H-H2O]+,0.978,52,False,,wrong
+sweep1_annotation_open_nort,2337,329.13808,5.548,Gibberellic_acid,[M+H-H2O]+,0.97,,False,,wrong
+sweep1_annotation_open_nort,2490,181.04942,5.697,Rosmarinic_acid,[M+2H]2+,0.826,23,False,,wrong
+sweep1_annotation_open_nort,2537,369.13047,5.733,Gibberellic_acid,[M+Na]+,0.139,2,False,Gibberellic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,2618,347.14933,5.797,Gibberellic_acid,[M+H]+,0.764,12,False,,wrong
+sweep1_annotation_open_nort,2618,347.14933,5.797,Gibberellic_acid,[M+H]+,0.689,,False,,wrong
+sweep1_annotation_open_nort,2642,147.04399,5.798,p_coumaric_acid,[M+H-H2O]+,0.964,5,False,p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,2642,147.04399,5.798,3_Coumaric_acid,[M+H-H2O]+,0.931,,False,p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,2660,165.05465,5.804,p_coumaric_acid,[M+H]+,0.837,,False,p_coumaric_acid [M+H]+,correct
+sweep1_annotation_open_nort,2660,165.05465,5.804,3_Coumaric_acid,[M+H]+,0.9,76,False,p_coumaric_acid [M+H]+,wrong
+sweep1_annotation_open_nort,2706,198.05245,5.847,Indole_3_acetic_acid,[M+Na]+,0.064,2,False,,wrong
+sweep1_annotation_open_nort,2744,201.01566,5.886,Dihydroxycoumarin,[M+Na]+,0.653,4,False,,unlisted
+sweep1_annotation_open_nort,2744,201.01566,5.886,Dihydroxycoumarin,[M+Na]+,0.514,,False,,unlisted
+sweep1_annotation_open_nort,2770,329.13796,5.896,Gibberellic_acid,[M+H-H2O]+,0.939,52,False,,wrong
+sweep1_annotation_open_nort,2770,329.13796,5.896,Gibberellic_acid,[M+H-H2O]+,0.879,,False,,wrong
+sweep1_annotation_open_nort,2740,379.04188,5.897,Dihydroxycoumarin,[2M+Na]+,0.961,4,False,Dihydroxycoumarin [2M+Na]+,correct
+sweep1_annotation_open_nort,2740,379.04188,5.897,Dihydroxycoumarin,[2M+Na]+,0.956,,False,Dihydroxycoumarin [2M+Na]+,correct
+sweep1_annotation_open_nort,2800,283.13256,5.913,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.973,,False,,wrong
+sweep1_annotation_open_nort,2800,283.13256,5.913,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.969,,False,,wrong
+sweep1_annotation_open_nort,2807,179.03371,5.921,Dihydroxycoumarin,[M+H]+,0.939,22,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,2807,179.03371,5.921,Dihydroxycoumarin,[M+H]+,0.934,,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,2996,153.01823,6.025,Gallic_acid,[M+H-H2O]+,0.437,39,False,,wrong
+sweep1_annotation_open_nort,2996,153.01823,6.025,Gallic_acid,[M+H-H2O]+,0.425,,False,,wrong
+sweep1_annotation_open_nort,2936,165.05464,6.031,3_Coumaric_acid,[M+H]+,0.894,72,False,3_Coumaric_acid [M+H]+,correct
+sweep1_annotation_open_nort,2936,165.05464,6.031,p_coumaric_acid,[M+H]+,0.832,,False,3_Coumaric_acid [M+H]+,wrong
+sweep1_annotation_open_nort,2932,147.04397,6.033,3_Coumaric_acid,[M+H-H2O]+,0.8,,False,p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,2932,147.04397,6.033,p_coumaric_acid,[M+H-H2O]+,0.83,5,False,p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,2940,219.10153,6.045,Lariciresinol,[M+H-C7H10O3]+,0.804,24,False,,wrong
+sweep1_annotation_open_nort,3032,201.0157,6.085,Dihydroxycoumarin,[M+Na]+,0.676,4,False,,unlisted
+sweep1_annotation_open_nort,3032,201.0157,6.085,Dihydroxycoumarin,[M+Na]+,0.521,,False,,unlisted
+sweep1_annotation_open_nort,2981,163.03889,6.09,Rosmarinic_acid,[M+H-C9H10O5]+,0.399,9,False,,wrong
+sweep1_annotation_open_nort,2981,163.03889,6.09,Rosmarinic_acid,[M+H-C9H10O5]+,0.346,,False,,wrong
+sweep1_annotation_open_nort,3055,364.17502,6.115,Gibberellic_acid,[M+NH4]+,0.985,95,False,,wrong
+sweep1_annotation_open_nort,3055,364.17502,6.115,Gibberellic_acid,[M+NH4]+,0.981,,False,,wrong
+sweep1_annotation_open_nort,3216,379.04199,6.258,Dihydroxycoumarin,[2M+Na]+,0.618,4,False,,wrong
+sweep1_annotation_open_nort,3216,379.04199,6.258,Dihydroxycoumarin,[2M+Na]+,0.613,,False,,wrong
+sweep1_annotation_open_nort,3250,165.05463,6.28,3_Coumaric_acid,[M+H]+,0.894,76,False,,unlisted
+sweep1_annotation_open_nort,3250,165.05463,6.28,p_coumaric_acid,[M+H]+,0.828,,False,,wrong
+sweep1_annotation_open_nort,3280,166.0862,6.29,Phenylalanine,[M+H]+,0.003,12,False,,wrong
+sweep1_annotation_open_nort,3280,166.0862,6.29,Phenylalanine,[M+H]+,0.003,12,False,,wrong
+sweep1_annotation_open_nort,3307,283.13258,6.335,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.986,,False,,unlisted
+sweep1_annotation_open_nort,3307,283.13258,6.335,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.968,,False,,unlisted
+sweep1_annotation_open_nort,3310,329.13796,6.335,Gibberellic_acid,[M+H-H2O]+,0.969,210,False,Gibberellic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,3310,329.13796,6.335,Gibberellic_acid,[M+H-H2O]+,0.901,,False,Gibberellic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,3300,347.14842,6.337,Gibberellic_acid,[M+H]+,0.988,73,False,Gibberellic_acid [M+H]+,correct
+sweep1_annotation_open_nort,3300,347.14842,6.337,Gibberellic_acid,[M+H]+,0.967,,False,Gibberellic_acid [M+H]+,correct
+sweep1_annotation_open_nort,3269,715.27152,6.341,Gibberellic_acid,[2M+Na]+,0.999,4,False,Gibberellic_acid [2M+Na]+,correct
+sweep1_annotation_open_nort,3269,715.27152,6.341,Gibberellic_acid,[2M+Na]+,0.994,,False,Gibberellic_acid [2M+Na]+,correct
+sweep1_annotation_open_nort,3358,364.17496,6.345,Gibberellic_acid,[M+NH4]+,0.984,94,False,Gibberellic_acid [M+NH4]+,correct
+sweep1_annotation_open_nort,3358,364.17496,6.345,Gibberellic_acid,[M+NH4]+,0.978,,False,Gibberellic_acid [M+NH4]+,correct
+sweep1_annotation_open_nort,3336,369.13039,6.352,Gibberellic_acid,[M+Na]+,0.8,2,False,Gibberellic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,3453,147.04397,6.393,3_Coumaric_acid,[M+H-H2O]+,0.86,14,False,p_coumaric_acid [M-H2O+H]+; p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,3453,147.04397,6.393,p_coumaric_acid,[M+H-H2O]+,0.851,,False,p_coumaric_acid [M-H2O+H]+; p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,3573,179.03375,6.461,Dihydroxycoumarin,[M+H]+,0.927,22,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,3573,179.03375,6.461,Dihydroxycoumarin,[M+H]+,0.915,,False,Dihydroxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,3578,383.14611,6.466,Lariciresinol,[M+Na]+,0.293,2,False,,wrong
+sweep1_annotation_open_nort,3551,176.07049,6.474,Indole_3_acetic_acid,[M+H]+,0.372,14,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_nort,3551,176.07049,6.474,Indole_3_acetic_acid,[M+H]+,0.154,,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_nort,3622,219.10145,6.493,Lariciresinol,[M+H-C7H10O3]+,0.956,53,False,Lariciresinol [M-C7H10O3+H]+,correct
+sweep1_annotation_open_nort,3727,165.05463,6.52,3_Coumaric_acid,[M+H]+,0.956,37,False,,wrong
+sweep1_annotation_open_nort,3727,165.05463,6.52,p_coumaric_acid,[M+H]+,0.935,,False,,wrong
+sweep1_annotation_open_nort,3744,361.09139,6.535,Rosmarinic_acid,[M+H]+,0.746,27,False,,wrong
+sweep1_annotation_open_nort,3744,361.09139,6.535,Rosmarinic_acid,[M+H]+,0.568,,False,,wrong
+sweep1_annotation_open_nort,3786,147.04398,6.551,3_Coumaric_acid,[M+H-H2O]+,0.719,12,False,p_coumaric_acid [M-H2O+H]+; p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,3786,147.04398,6.551,p_coumaric_acid,[M+H-H2O]+,0.702,,False,p_coumaric_acid [M-H2O+H]+; p_coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+; 3_Coumaric_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,3760,175.06275,6.597,Indole_3_acetic_acid,[M-e]+,0.984,25,False,Indole_3_acetic_acid [M-e]+,correct
+sweep1_annotation_open_nort,3766,176.07047,6.601,Indole_3_acetic_acid,[M+H]+,0.967,33,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_nort,3766,176.07047,6.601,Indole_3_acetic_acid,[M+H]+,0.899,,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_nort,3769,198.05243,6.601,Indole_3_acetic_acid,[M+Na]+,0.856,4,False,Indole_3_acetic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,3769,198.05243,6.601,Indole_3_acetic_acid,[M+Na]+,0.225,,False,Indole_3_acetic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,3773,220.03435,6.602,Indole_3_acetic_acid,[M+2Na-H]+,0.343,4,False,Indole_3_acetic_acid [M-H+2Na]+,correct
+sweep1_annotation_open_nort,3715,351.13362,6.602,Indole_3_acetic_acid,[2M+H]+,0.991,52,False,Indole_3_acetic_acid [2M+H]+,correct
+sweep1_annotation_open_nort,3932,219.10156,6.712,Lariciresinol,[M+H-C7H10O3]+,0.953,53,False,,wrong
+sweep1_annotation_open_nort,3911,139.03895,6.717,Salicylic_acid,[M+H]+,0.984,35,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_open_nort,3911,139.03895,6.717,Salicylic_acid,[M+H]+,0.974,,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_open_nort,3993,271.05984,6.722,Emodin,[M+H]+,0.076,12,False,,wrong
+sweep1_annotation_open_nort,3993,271.05984,6.722,Emodin,[M+H]+,0.035,,False,,wrong
+sweep1_annotation_open_nort,3891,163.03889,6.732,Rosmarinic_acid,[M+H-C9H10O5]+,0.982,17,False,,wrong
+sweep1_annotation_open_nort,3891,163.03889,6.732,Rosmarinic_acid,[M+H-C9H10O5]+,0.975,,False,,wrong
+sweep1_annotation_open_nort,4015,121.02833,6.738,Salicylic_acid,[M+H-H2O]+,0.944,33,False,Salicylic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,4048,369.13071,6.766,Gibberellic_acid,[M+Na]+,0.731,2,False,Gibberellic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,4201,139.03893,6.835,Salicylic_acid,[M+H]+,0.918,35,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_open_nort,4201,139.03893,6.835,Salicylic_acid,[M+H]+,0.901,,False,Salicylic_acid [M+H]+; Salicylic_acid [M+H]+,correct
+sweep1_annotation_open_nort,4168,149.05963,6.835,Phenylalanine,[M+H-NH3]+,0.252,22,False,,wrong
+sweep1_annotation_open_nort,4168,149.05963,6.835,Phenylalanine,[M+H-NH3]+,0.215,,False,,wrong
+sweep1_annotation_open_nort,4226,165.05469,6.838,3_Coumaric_acid,[M+H]+,0.921,40,False,,wrong
+sweep1_annotation_open_nort,4226,165.05469,6.838,p_coumaric_acid,[M+H]+,0.859,,False,,wrong
+sweep1_annotation_open_nort,4213,715.27259,6.874,Gibberellic_acid,[2M+Na]+,0.999,3,False,,wrong
+sweep1_annotation_open_nort,4213,715.27259,6.874,Gibberellic_acid,[2M+Na]+,0.993,,False,,wrong
+sweep1_annotation_open_nort,4215,163.03885,6.887,Rosmarinic_acid,[M+H-C9H10O5]+,0.984,24,False,,unlisted
+sweep1_annotation_open_nort,4215,163.03885,6.887,Rosmarinic_acid,[M+H-C9H10O5]+,0.978,,False,,unlisted
+sweep1_annotation_open_nort,4250,361.09147,6.894,Rosmarinic_acid,[M+H]+,0.96,31,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_open_nort,4250,361.09147,6.894,Rosmarinic_acid,[M+H]+,0.727,,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_open_nort,4260,405.05535,6.898,Rosmarinic_acid,[M+2Na-H]+,0.914,3,False,,unlisted
+sweep1_annotation_open_nort,4276,179.03378,6.9,Dihydroxycoumarin,[M+H]+,0.624,19,False,,wrong
+sweep1_annotation_open_nort,4276,179.03378,6.9,Dihydroxycoumarin,[M+H]+,0.58,,False,,wrong
+sweep1_annotation_open_nort,4251,378.11807,6.902,Rosmarinic_acid,[M+NH4]+,0.867,20,False,Rosmarinic_acid [M+NH4]+,correct
+sweep1_annotation_open_nort,4337,379.04211,6.908,Dihydroxycoumarin,[2M+Na]+,0.435,3,False,,wrong
+sweep1_annotation_open_nort,4337,379.04211,6.908,Dihydroxycoumarin,[2M+Na]+,0.431,,False,,wrong
+sweep1_annotation_open_nort,4193,383.07329,6.908,Rosmarinic_acid,[M+Na]+,0.972,6,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,4193,383.07329,6.908,Rosmarinic_acid,[M+Na]+,0.965,,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,4346,181.04937,6.912,Rosmarinic_acid,[M+2H]2+,0.902,33,False,Rosmarinic_acid [M+2H]2+,correct
+sweep1_annotation_open_nort,4315,357.05989,6.913,Dihydroxycoumarin,[2M+H]+,0.329,3,False,,wrong
+sweep1_annotation_open_nort,4240,347.14859,6.921,Gibberellic_acid,[M+H]+,0.969,50,False,,wrong
+sweep1_annotation_open_nort,4240,347.14859,6.921,Gibberellic_acid,[M+H]+,0.96,,False,,wrong
+sweep1_annotation_open_nort,4322,177.05451,6.943,7_Methoxycoumarin,[M+H]+,0.237,18,False,,wrong
+sweep1_annotation_open_nort,4396,329.13813,6.982,Gibberellic_acid,[M+H-H2O]+,0.975,165,False,,wrong
+sweep1_annotation_open_nort,4396,329.13813,6.982,Gibberellic_acid,[M+H-H2O]+,0.935,,False,,wrong
+sweep1_annotation_open_nort,4653,383.14608,6.989,Lariciresinol,[M+Na]+,0.336,2,False,,unlisted
+sweep1_annotation_open_nort,4384,283.13271,6.995,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.975,,False,,wrong
+sweep1_annotation_open_nort,4384,283.13271,6.995,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.961,,False,,wrong
+sweep1_annotation_open_nort,4480,369.1307,6.998,Gibberellic_acid,[M+Na]+,0.995,2,False,Gibberellic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,4532,219.1014,7.03,Lariciresinol,[M+H-C7H10O3]+,0.968,61,False,Lariciresinol [M-C7H10O3+H]+,correct
+sweep1_annotation_open_nort,4553,743.30271,7.036,Lariciresinol,[2M+Na]+,0.997,3,False,,unlisted
+sweep1_annotation_open_nort,4563,721.32078,7.036,Lariciresinol,[2M+H]+,0.99,36,False,,unlisted
+sweep1_annotation_open_nort,4539,343.08085,7.036,Rosmarinic_acid,[M+H-H2O]+,0.794,12,False,Rosmarinic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,4615,379.04211,7.043,Dihydroxycoumarin,[2M+Na]+,0.387,2,False,,wrong
+sweep1_annotation_open_nort,4615,379.04211,7.043,Dihydroxycoumarin,[2M+Na]+,0.384,,False,,wrong
+sweep1_annotation_open_nort,4545,361.09139,7.045,Rosmarinic_acid,[M+H]+,0.955,35,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_open_nort,4545,361.09139,7.045,Rosmarinic_acid,[M+H]+,0.83,,False,Rosmarinic_acid [M+H]+,correct
+sweep1_annotation_open_nort,4661,383.07329,7.046,Rosmarinic_acid,[M+Na]+,0.987,6,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,4661,383.07329,7.046,Rosmarinic_acid,[M+Na]+,0.979,,False,Rosmarinic_acid [M+Na]+; Rosmarinic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,4589,179.03373,7.047,Dihydroxycoumarin,[M+H]+,0.464,21,False,,wrong
+sweep1_annotation_open_nort,4589,179.03373,7.047,Dihydroxycoumarin,[M+H]+,0.417,,False,,wrong
+sweep1_annotation_open_nort,4587,181.04936,7.048,Rosmarinic_acid,[M+2H]2+,0.912,35,False,Rosmarinic_acid [M+2H]2+,correct
+sweep1_annotation_open_nort,4592,405.05535,7.051,Rosmarinic_acid,[M+2Na-H]+,0.927,6,False,,unlisted
+sweep1_annotation_open_nort,4585,163.03883,7.053,Rosmarinic_acid,[M+H-C9H10O5]+,0.92,22,False,,unlisted
+sweep1_annotation_open_nort,4585,163.03883,7.053,Rosmarinic_acid,[M+H-C9H10O5]+,0.886,,False,,unlisted
+sweep1_annotation_open_nort,4662,743.15736,7.053,Rosmarinic_acid,[2M+Na]+,0.989,19,False,Rosmarinic_acid [2M+Na]+,correct
+sweep1_annotation_open_nort,4662,743.15736,7.053,Rosmarinic_acid,[2M+Na]+,0.985,,False,Rosmarinic_acid [2M+Na]+,correct
+sweep1_annotation_open_nort,4633,147.04401,7.062,3_Coumaric_acid,[M+H-H2O]+,0.527,6,False,,wrong
+sweep1_annotation_open_nort,4633,147.04401,7.062,p_coumaric_acid,[M+H-H2O]+,0.518,,False,,wrong
+sweep1_annotation_open_nort,4634,201.01569,7.074,Dihydroxycoumarin,[M+Na]+,0.541,2,False,,wrong
+sweep1_annotation_open_nort,4634,201.01569,7.074,Dihydroxycoumarin,[M+Na]+,0.183,,False,,wrong
+sweep1_annotation_open_nort,4692,357.06064,7.123,Dihydroxycoumarin,[2M+H]+,0.206,5,False,,wrong
+sweep1_annotation_open_nort,4714,283.13278,7.145,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.967,,False,,wrong
+sweep1_annotation_open_nort,4714,283.13278,7.145,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.962,,False,,wrong
+sweep1_annotation_open_nort,4727,329.13821,7.159,Gibberellic_acid,[M+H-H2O]+,0.96,52,False,,wrong
+sweep1_annotation_open_nort,4727,329.13821,7.159,Gibberellic_acid,[M+H-H2O]+,0.957,,False,,wrong
+sweep1_annotation_open_nort,4764,265.14324,7.202,Abscisic_acid,[M+H]+,0.768,92,False,,wrong
+sweep1_annotation_open_nort,4764,265.14324,7.202,Abscisic_acid,[M+H]+,0.723,,False,,wrong
+sweep1_annotation_open_nort,4737,287.12521,7.202,Abscisic_acid,[M+Na]+,0.065,1,False,,wrong
+sweep1_annotation_open_nort,4754,177.05446,7.204,7_Methoxycoumarin,[M+H]+,0.913,31,False,7_Methoxycoumarin [M+H]+,correct
+sweep1_annotation_open_nort,4766,247.13287,7.204,Abscisic_acid,[M+H-H2O]+,0.817,22,False,,wrong
+sweep1_annotation_open_nort,4766,247.13287,7.204,Abscisic_acid,[M+H-H2O]+,0.817,22,False,,wrong
+sweep1_annotation_open_nort,4759,271.05984,7.204,Emodin,[M+H]+,0.228,3,False,,wrong
+sweep1_annotation_open_nort,4759,271.05984,7.204,Emodin,[M+H]+,0.224,,False,,wrong
+sweep1_annotation_open_nort,4733,201.12734,7.206,Abscisic_acid,[M+H-CH2O2-H2O]+,0.791,,False,,wrong
+sweep1_annotation_open_nort,4733,201.12734,7.206,Abscisic_acid,[M+H-CH2O2-H2O]+,0.78,,False,,wrong
+sweep1_annotation_open_nort,4798,199.03637,7.229,7_Methoxycoumarin,[M+Na]+,0.229,2,False,,unlisted
+sweep1_annotation_open_nort,4791,149.05964,7.242,Phenylalanine,[M+H-NH3]+,0.224,28,False,,wrong
+sweep1_annotation_open_nort,4791,149.05964,7.242,Phenylalanine,[M+H-NH3]+,0.176,,False,,wrong
+sweep1_annotation_open_nort,4911,188.07039,7.281,L_Tryptophan,[M+H-NH3]+,0.257,9,False,,wrong
+sweep1_annotation_open_nort,4997,179.03387,7.296,Dihydroxycoumarin,[M+H]+,0.725,17,False,,wrong
+sweep1_annotation_open_nort,4997,179.03387,7.296,Dihydroxycoumarin,[M+H]+,0.69,,False,,wrong
+sweep1_annotation_open_nort,5040,219.10153,7.329,Lariciresinol,[M+H-C7H10O3]+,0.968,49,False,,wrong
+sweep1_annotation_open_nort,5061,271.05997,7.404,Emodin,[M+H]+,0.298,6,False,,wrong
+sweep1_annotation_open_nort,5061,271.05997,7.404,Emodin,[M+H]+,0.289,,False,,wrong
+sweep1_annotation_open_nort,5108,163.03886,7.444,Rosmarinic_acid,[M+H-C9H10O5]+,0.778,22,False,,wrong
+sweep1_annotation_open_nort,5108,163.03886,7.444,Rosmarinic_acid,[M+H-C9H10O5]+,0.744,,False,,wrong
+sweep1_annotation_open_nort,5149,176.07064,7.445,Indole_3_acetic_acid,[M+H]+,0.475,17,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_nort,5149,176.07064,7.445,Indole_3_acetic_acid,[M+H]+,0.427,,False,Indole_3_acetic_acid [M+H]+,correct
+sweep1_annotation_open_nort,5184,361.09197,7.449,Rosmarinic_acid,[M+H]+,0.9,23,False,,wrong
+sweep1_annotation_open_nort,5184,361.09197,7.449,Rosmarinic_acid,[M+H]+,0.647,,False,,wrong
+sweep1_annotation_open_nort,5119,283.13284,7.46,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.979,,False,,wrong
+sweep1_annotation_open_nort,5119,283.13284,7.46,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.976,,False,,wrong
+sweep1_annotation_open_nort,5183,343.08144,7.501,Rosmarinic_acid,[M+H-H2O]+,0.861,8,False,,wrong
+sweep1_annotation_open_nort,5348,147.04402,7.592,p_coumaric_acid,[M+H-H2O]+,0.962,5,False,,wrong
+sweep1_annotation_open_nort,5348,147.04402,7.592,3_Coumaric_acid,[M+H-H2O]+,0.932,,False,,wrong
+sweep1_annotation_open_nort,5325,309.10694,7.602,Abscisic_acid,[M+2Na-H]+,0.858,3,False,,unlisted
+sweep1_annotation_open_nort,5362,201.12718,7.605,Abscisic_acid,[M+H-CH2O2-H2O]+,0.99,,False,,unlisted
+sweep1_annotation_open_nort,5362,201.12718,7.605,Abscisic_acid,[M+H-CH2O2-H2O]+,0.978,,False,,unlisted
+sweep1_annotation_open_nort,5411,282.16943,7.605,Abscisic_acid,[M+NH4]+,0.991,78,False,Abscisic_acid [M+NH4]+,correct
+sweep1_annotation_open_nort,5440,265.14309,7.605,Abscisic_acid,[M+H]+,0.984,114,False,Abscisic_acid [M+H]+,correct
+sweep1_annotation_open_nort,5440,265.14309,7.605,Abscisic_acid,[M+H]+,0.975,,False,Abscisic_acid [M+H]+,correct
+sweep1_annotation_open_nort,5340,551.26098,7.605,Abscisic_acid,[2M+Na]+,0.986,27,False,Abscisic_acid [2M+Na]+,correct
+sweep1_annotation_open_nort,5340,551.26098,7.605,Abscisic_acid,[2M+Na]+,0.98,,False,Abscisic_acid [2M+Na]+,correct
+sweep1_annotation_open_nort,5359,247.13259,7.605,Abscisic_acid,[M+H-H2O]+,0.981,140,False,Abscisic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,5359,247.13259,7.605,Abscisic_acid,[M+H-H2O]+,0.957,,False,Abscisic_acid [M-H2O+H]+,correct
+sweep1_annotation_open_nort,5360,287.12501,7.605,Abscisic_acid,[M+Na]+,0.686,26,False,Abscisic_acid [M+Na]+,correct
+sweep1_annotation_open_nort,5390,211.1115,7.607,Abscisic_acid,[M+H-3H2O]+,0.983,22,False,Abscisic_acid [M-3H2O+H]+,correct
+sweep1_annotation_open_nort,5390,211.1115,7.607,Abscisic_acid,[M+H-3H2O]+,0.98,,False,Abscisic_acid [M-3H2O+H]+,correct
+sweep1_annotation_open_nort,5339,529.27889,7.61,Abscisic_acid,[2M+H]+,0.991,86,False,Abscisic_acid [2M+H]+,correct
+sweep1_annotation_open_nort,5339,529.27889,7.61,Abscisic_acid,[2M+H]+,0.991,86,False,Abscisic_acid [2M+H]+,correct
+sweep1_annotation_open_nort,5489,163.03884,7.66,Rosmarinic_acid,[M+H-C9H10O5]+,0.934,20,False,,wrong
+sweep1_annotation_open_nort,5489,163.03884,7.66,Rosmarinic_acid,[M+H-C9H10O5]+,0.928,,False,,wrong
+sweep1_annotation_open_nort,5560,177.05451,7.661,7_Methoxycoumarin,[M+H]+,0.613,21,False,,wrong
+sweep1_annotation_open_nort,5572,149.05978,7.707,Phenylalanine,[M+H-NH3]+,0.149,15,False,,wrong
+sweep1_annotation_open_nort,5572,149.05978,7.707,Phenylalanine,[M+H-NH3]+,0.108,,False,,wrong
+sweep1_annotation_open_nort,5682,188.0705,7.794,L_Tryptophan,[M+H-NH3]+,0.329,13,False,,wrong
+sweep1_annotation_open_nort,5773,163.03889,7.837,Rosmarinic_acid,[M+H-C9H10O5]+,0.923,18,False,,wrong
+sweep1_annotation_open_nort,5773,163.03889,7.837,Rosmarinic_acid,[M+H-C9H10O5]+,0.909,,False,,wrong
+sweep1_annotation_open_nort,5733,283.13285,7.852,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.726,,False,,wrong
+sweep1_annotation_open_nort,5733,283.13285,7.852,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.72,,False,,wrong
+sweep1_annotation_open_nort,5748,351.1335,7.87,Indole_3_acetic_acid,[2M+H]+,0.461,18,False,,wrong
+sweep1_annotation_open_nort,5863,177.05455,7.894,7_Methoxycoumarin,[M+H]+,0.23,15,False,,wrong
+sweep1_annotation_open_nort,5917,219.10153,7.975,Lariciresinol,[M+H-C7H10O3]+,0.936,53,False,,wrong
+sweep1_annotation_open_nort,6066,351.13357,8.062,Indole_3_acetic_acid,[2M+H]+,0.546,26,False,,wrong
+sweep1_annotation_open_nort,6153,283.13276,8.103,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.721,,False,,wrong
+sweep1_annotation_open_nort,6153,283.13276,8.103,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.716,,False,,wrong
+sweep1_annotation_open_nort,6415,283.13289,8.27,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.804,,False,,wrong
+sweep1_annotation_open_nort,6415,283.13289,8.27,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.799,,False,,wrong
+sweep1_annotation_open_nort,6490,351.13368,8.279,Indole_3_acetic_acid,[2M+H]+,0.611,26,False,,wrong
+sweep1_annotation_open_nort,6541,364.17499,8.332,Gibberellic_acid,[M+NH4]+,0.587,4,False,,wrong
+sweep1_annotation_open_nort,6541,364.17499,8.332,Gibberellic_acid,[M+NH4]+,0.569,,False,,wrong
+sweep1_annotation_open_nort,6536,271.05992,8.363,Emodin,[M+H]+,0.571,30,False,,wrong
+sweep1_annotation_open_nort,6536,271.05992,8.363,Emodin,[M+H]+,0.525,,False,,wrong
+sweep1_annotation_open_nort,6624,343.08099,8.376,Rosmarinic_acid,[M+H-H2O]+,0.057,4,False,,wrong
+sweep1_annotation_open_nort,6783,201.12728,8.472,Abscisic_acid,[M+H-CH2O2-H2O]+,0.98,,False,,wrong
+sweep1_annotation_open_nort,6783,201.12728,8.472,Abscisic_acid,[M+H-CH2O2-H2O]+,0.972,,False,,wrong
+sweep1_annotation_open_nort,6824,247.13276,8.474,Abscisic_acid,[M+H-H2O]+,0.942,102,False,,wrong
+sweep1_annotation_open_nort,6824,247.13276,8.474,Abscisic_acid,[M+H-H2O]+,0.915,,False,,wrong
+sweep1_annotation_open_nort,7143,121.02824,8.666,Salicylic_acid,[M+H-H2O]+,0.647,31,False,,wrong
+sweep1_annotation_open_nort,7158,177.05448,8.675,7_Methoxycoumarin,[M+H]+,0.165,21,False,,wrong
+sweep1_annotation_open_nort,7152,163.0388,8.677,Rosmarinic_acid,[M+H-C9H10O5]+,0.63,17,False,,wrong
+sweep1_annotation_open_nort,7152,163.0388,8.677,Rosmarinic_acid,[M+H-C9H10O5]+,0.623,,False,,wrong
+sweep1_annotation_open_nort,7155,181.04936,8.678,Rosmarinic_acid,[M+2H]2+,0.554,23,False,,wrong
+sweep1_annotation_open_nort,7228,307.0363,8.726,Formononetin,[M+K]+,0.272,2,False,,unlisted
+sweep1_annotation_open_nort,7233,291.0624,8.726,Formononetin,[M+Na]+,0.781,16,False,Formononetin [M+Na]+,correct
+sweep1_annotation_open_nort,7234,269.08053,8.728,Formononetin,[M+H]+,0.98,80,False,Formononetin [M+H]+,correct
+sweep1_annotation_open_nort,7234,269.08053,8.728,Formononetin,[M+H]+,0.973,,False,Formononetin [M+H]+,correct
+sweep1_annotation_open_nort,7235,559.13553,8.728,Formononetin,[2M+Na]+,0.994,3,False,Formononetin [2M+Na]+,correct
+sweep1_annotation_open_nort,7235,559.13553,8.728,Formononetin,[2M+Na]+,0.989,,False,Formononetin [2M+Na]+,correct
+sweep1_annotation_open_nort,7719,283.13246,9.106,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.593,,False,,wrong
+sweep1_annotation_open_nort,7719,283.13246,9.106,Gibberellic_acid,[M+H-CH2O2-H2O]+,0.587,,False,,wrong
+sweep1_annotation_open_nort,7699,351.13358,9.147,Indole_3_acetic_acid,[2M+H]+,0.94,33,False,,wrong
+sweep1_annotation_open_nort,7919,166.08617,9.303,Phenylalanine,[M+H]+,0.004,8,False,,wrong
+sweep1_annotation_open_nort,8072,291.06269,9.349,Formononetin,[M+Na]+,0.224,8,False,,wrong
+sweep1_annotation_open_nort,8099,201.01543,9.416,Dihydroxycoumarin,[M+Na]+,0.047,1,False,,wrong
+sweep1_annotation_open_nort,8121,179.03356,9.428,Dihydroxycoumarin,[M+H]+,0.876,22,False,,wrong
+sweep1_annotation_open_nort,8121,179.03356,9.428,Dihydroxycoumarin,[M+H]+,0.865,,False,,wrong
+sweep1_annotation_open_nort,8212,593.2612,9.505,Piperine,[2M+Na]+,0.995,6,False,Piperine [2M+Na]+,correct
+sweep1_annotation_open_nort,8212,593.2612,9.505,Piperine,[2M+Na]+,0.995,6,False,Piperine [2M+Na]+,correct
+sweep1_annotation_open_nort,8226,286.14339,9.51,Piperine,[M+H]+,0.991,45,False,Piperine [M+H]+,correct
+sweep1_annotation_open_nort,8226,286.14339,9.51,Piperine,[M+H]+,0.982,,False,Piperine [M+H]+,correct
+sweep1_annotation_open_nort,8234,571.27933,9.519,Piperine,[2M+H]+,0.911,29,False,Piperine [2M+H]+,correct
+sweep1_annotation_open_nort,8234,571.27933,9.519,Piperine,[2M+H]+,0.873,,False,Piperine [2M+H]+,correct
+sweep1_annotation_open_nort,8316,282.16987,9.544,Abscisic_acid,[M+NH4]+,0.091,7,False,,wrong
+sweep1_annotation_open_nort,8346,287.12532,9.562,Abscisic_acid,[M+Na]+,0.002,1,False,,wrong
+sweep1_annotation_open_nort,8418,571.27943,9.636,Piperine,[2M+H]+,0.895,29,False,Piperine [2M+H]+,correct
+sweep1_annotation_open_nort,8418,571.27943,9.636,Piperine,[2M+H]+,0.864,,False,Piperine [2M+H]+,correct
+sweep1_annotation_open_nort,8421,149.05964,9.65,Phenylalanine,[M+H-NH3]+,0.193,25,False,,wrong
+sweep1_annotation_open_nort,8421,149.05964,9.65,Phenylalanine,[M+H-NH3]+,0.141,,False,,wrong
+sweep1_annotation_open_nort,8605,163.03885,9.757,Rosmarinic_acid,[M+H-C9H10O5]+,0.466,11,False,,wrong
+sweep1_annotation_open_nort,8605,163.03885,9.757,Rosmarinic_acid,[M+H-C9H10O5]+,0.439,,False,,wrong
+sweep1_annotation_open_nort,8709,177.05454,9.813,7_Methoxycoumarin,[M+H]+,0.025,8,False,,wrong
+sweep1_annotation_open_nort,8952,571.27973,10.031,Piperine,[2M+H]+,0.431,12,False,,wrong
+sweep1_annotation_open_nort,8952,571.27973,10.031,Piperine,[2M+H]+,0.315,,False,,wrong
+sweep1_annotation_open_nort,8964,593.26144,10.037,Piperine,[2M+Na]+,0.984,2,False,,wrong
+sweep1_annotation_open_nort,8964,593.26144,10.037,Piperine,[2M+Na]+,0.978,,False,,wrong
+sweep1_annotation_open_nort,9041,181.04944,10.098,Rosmarinic_acid,[M+2H]2+,0.582,18,False,,wrong
+sweep1_annotation_open_nort,9112,571.27977,10.138,Piperine,[2M+H]+,0.834,15,False,,wrong
+sweep1_annotation_open_nort,9112,571.27977,10.138,Piperine,[2M+H]+,0.612,,False,,wrong
+sweep1_annotation_open_nort,9174,165.05483,10.225,3_Coumaric_acid,[M+H]+,0.382,57,False,,wrong
+sweep1_annotation_open_nort,9174,165.05483,10.225,p_coumaric_acid,[M+H]+,0.265,,False,,wrong
+sweep1_annotation_open_nort,9496,593.26169,10.438,Piperine,[2M+Na]+,0.941,1,False,,wrong
+sweep1_annotation_open_nort,9496,593.26169,10.438,Piperine,[2M+Na]+,0.94,,False,,wrong
+sweep1_annotation_open_nort,9498,571.27977,10.443,Piperine,[2M+H]+,0.489,16,False,,wrong
+sweep1_annotation_open_nort,9498,571.27977,10.443,Piperine,[2M+H]+,0.359,,False,,wrong
+sweep1_annotation_open_nort,9531,205.19504,10.463,Nerolidol,[M+H-H2O]+,0.883,47,False,,wrong
+sweep1_annotation_open_nort,9531,205.19504,10.463,Nerolidol,[M+H-H2O]+,0.861,,False,,wrong
+sweep1_annotation_open_nort,9632,271.05989,10.516,Emodin,[M+H]+,0.986,41,False,Emodin [M+H]+,correct
+sweep1_annotation_open_nort,9632,271.05989,10.516,Emodin,[M+H]+,0.962,,False,Emodin [M+H]+,correct
+sweep1_annotation_open_nort,9673,121.02827,10.556,Salicylic_acid,[M+H-H2O]+,0.587,30,False,,wrong
+sweep1_annotation_open_nort,9740,163.03881,10.557,Rosmarinic_acid,[M+H-C9H10O5]+,0.497,18,False,,wrong
+sweep1_annotation_open_nort,9740,163.03881,10.557,Rosmarinic_acid,[M+H-C9H10O5]+,0.493,,False,,wrong
+sweep1_annotation_open_nort,9724,181.04935,10.566,Rosmarinic_acid,[M+2H]2+,0.562,24,False,,wrong
+sweep1_annotation_open_nort,9937,571.27977,10.756,Piperine,[2M+H]+,0.132,16,False,,wrong
+sweep1_annotation_open_nort,9937,571.27977,10.756,Piperine,[2M+H]+,0.096,,False,,wrong
+sweep1_annotation_open_nort,9955,593.26158,10.758,Piperine,[2M+Na]+,0.985,2,False,,wrong
+sweep1_annotation_open_nort,9955,593.26158,10.758,Piperine,[2M+Na]+,0.984,,False,,wrong
+sweep1_annotation_open_nort,10219,195.08677,10.899,Caffeine,[M+H]+,0.031,9,False,,wrong
+sweep1_annotation_open_nort,10219,195.08677,10.899,Caffeine,[M+H]+,0.017,,False,,wrong
+sweep1_annotation_open_nort,10252,163.03887,10.921,Rosmarinic_acid,[M+H-C9H10O5]+,0.42,14,False,,wrong
+sweep1_annotation_open_nort,10252,163.03887,10.921,Rosmarinic_acid,[M+H-C9H10O5]+,0.347,,False,,wrong
+sweep1_annotation_open_nort,10265,181.04939,10.926,Rosmarinic_acid,[M+2H]2+,0.62,22,False,,wrong
+sweep1_annotation_open_nort,10440,351.1336,11.07,Indole_3_acetic_acid,[2M+H]+,0.046,6,False,,wrong
+sweep1_annotation_open_nort,10546,205.19495,11.148,Nerolidol,[M+H-H2O]+,0.937,80,False,Nerolidol [M-H2O+H]+,correct
+sweep1_annotation_open_nort,10546,205.19495,11.148,Nerolidol,[M+H-H2O]+,0.924,,False,Nerolidol [M-H2O+H]+,correct
+sweep1_annotation_open_nort,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.972,104,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_open_nort,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.953,,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_open_nort,10560,427.39295,11.155,Nerolidol,[2M+H-H2O]+,0.937,,False,Nerolidol [2M-H2O+H]+,correct
+sweep1_annotation_open_nort,10568,223.20545,11.156,Nerolidol,[M+H]+,0.918,44,False,Nerolidol [M+H]+,correct
+sweep1_annotation_open_nort,10568,223.20545,11.156,Nerolidol,[M+H]+,0.918,44,False,Nerolidol [M+H]+,correct
+sweep1_annotation_open_nort,10575,245.18727,11.164,Nerolidol,[M+Na]+,0.917,24,False,Nerolidol [M+Na]+,correct
+sweep1_annotation_open_nort,10894,195.08667,11.327,Caffeine,[M+H]+,0.03,8,False,,wrong
+sweep1_annotation_open_nort,10894,195.08667,11.327,Caffeine,[M+H]+,0.017,,False,,wrong
+sweep1_annotation_open_nort,11526,195.08674,11.695,Caffeine,[M+H]+,0.014,5,False,,wrong
+sweep1_annotation_open_nort,11526,195.08674,11.695,Caffeine,[M+H]+,0.0,,False,,wrong
+sweep1_annotation_open_nort,11739,522.20335,11.785,Raffinose,[M+NH4]+,0.0,1,False,,wrong
+sweep1_annotation_open_nort,11739,522.20335,11.785,Raffinose,[M+NH4]+,0.0,1,False,,wrong
+sweep1_annotation_open_nort,12730,163.03874,12.216,Rosmarinic_acid,[M+H-C9H10O5]+,0.374,12,False,,wrong
+sweep1_annotation_open_nort,12730,163.03874,12.216,Rosmarinic_acid,[M+H-C9H10O5]+,0.36,,False,,wrong
+sweep1_annotation_open_nort,12929,181.04935,12.279,Rosmarinic_acid,[M+2H]2+,0.564,17,False,,wrong
+sweep1_annotation_open_nort,13112,163.03876,12.408,Rosmarinic_acid,[M+H-C9H10O5]+,0.463,14,False,,wrong
+sweep1_annotation_open_nort,13112,163.03876,12.408,Rosmarinic_acid,[M+H-C9H10O5]+,0.439,,False,,wrong
+sweep1_annotation_open_nort,13128,181.04931,12.415,Rosmarinic_acid,[M+2H]2+,0.576,19,False,,wrong
+sweep1_annotation_open_nort,14763,427.39359,12.958,Nerolidol,[2M+H-H2O]+,0.828,28,False,,wrong
+sweep1_annotation_open_nort,14763,427.39359,12.958,Nerolidol,[2M+H-H2O]+,0.827,,False,,wrong
+sweep1_annotation_open_nort,14763,427.39359,12.958,Nerolidol,[2M+H-H2O]+,0.784,,False,,wrong
+sweep1_annotation_open_nort,16872,149.05957,14.18,Phenylalanine,[M+H-NH3]+,0.391,22,False,,wrong
+sweep1_annotation_open_nort,16872,149.05957,14.18,Phenylalanine,[M+H-NH3]+,0.341,,False,,wrong
+sweep1_annotation_open_nort,17406,147.04394,14.843,p_coumaric_acid,[M+H-H2O]+,0.799,4,False,,wrong
+sweep1_annotation_open_nort,17406,147.04394,14.843,3_Coumaric_acid,[M+H-H2O]+,0.779,,False,,wrong
+sweep1_annotation_open_nort,17407,165.05444,14.85,3_Coumaric_acid,[M+H]+,0.6,43,False,,wrong
+sweep1_annotation_open_nort,17407,165.05444,14.85,p_coumaric_acid,[M+H]+,0.517,,False,,wrong

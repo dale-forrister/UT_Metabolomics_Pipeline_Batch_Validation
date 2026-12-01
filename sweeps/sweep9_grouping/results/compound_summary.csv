@@ -1,0 +1,14 @@
+label,cmp_n,cmp_multi,cmp_ions_possible,cmp_ions_in,cmp_std_one,cmp_std_split,cmp_mass_ok,cmp_merged,cmp_std_rows,cmp_std_median_size,cmp_std_largest,cmp_std_background,cmp_largest
+sweep9_grouping_default,4857,1003,44,24,9,12,3,0,213,8,33,0,33
+sweep9_grouping_iso_ms2false,4794,973,44,25,10,11,3,0,186,7,27,0,27
+sweep9_grouping_iso_off,5020,1302,44,24,10,11,2,0,247,10,36,0,36
+sweep9_grouping_shape0p8,4768,1015,44,23,8,13,4,0,207,7,33,0,33
+sweep9_grouping_shape0p9,5039,963,44,22,9,12,3,0,201,7,33,0,33
+sweep9_grouping_height0p5,4283,1115,44,18,9,12,4,0,242,10,38,0,38
+sweep9_grouping_height0p9,6015,759,44,13,7,14,3,0,122,4,20,0,20
+sweep9_grouping_corrrt0p03,5094,957,44,24,9,12,2,0,186,7,32,0,32
+sweep9_grouping_corrrt0p1,4703,1024,44,22,9,12,3,0,224,9,27,0,27
+sweep9_grouping_iin_common4,4845,993,44,24,9,12,6,0,199,7,33,0,33
+sweep9_grouping_iin_comprehensive27,4863,1009,44,22,9,12,4,0,206,7,33,0,33
+sweep9_grouping_iin_detected8,4851,998,44,24,9,12,3,0,214,7,33,0,33
+sweep9_grouping_iin_off,4805,908,44,22,9,12,0,0,239,8,33,0,33

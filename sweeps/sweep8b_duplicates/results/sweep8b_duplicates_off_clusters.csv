@@ -1,0 +1,101 @@
+cocktail,mz,rt,compounds,types,ions,win,n_features,duplicates,merged,feature_ids
+S1,527.15826,0.699,Raffinose,main ion,[M+Na]+,0.5,2,1,FALSE,208;407
+S1,505.17631,0.699,Raffinose,[M+H]+,[M+H]+,0.5,0,0,FALSE,""
+S1,543.13219,0.699,Raffinose,adduct,[M+K]+,0.5,1,0,FALSE,199
+S1,487.16575,0.699,Raffinose,adduct,[M-H2O+H]+,0.5,0,0,FALSE,""
+S1,272.06526,0.699,Raffinose,adduct,[M+Ca]2+,0.5,1,0,FALSE,206
+S1,522.20286,0.699,Raffinose,adduct,[M+NH4]+,0.5,1,0,FALSE,212
+S1,1031.32729,0.699,Raffinose,adduct,[2M+Na]+,0.5,0,0,FALSE,""
+S1,150.05833,0.744,Methionine,main ion,[M+H]+,0.5,1,0,FALSE,263
+S1,172.04027,0.744,Methionine,adduct,[M+Na]+,0.5,1,0,FALSE,262
+S1,194.02221,0.744,Methionine,adduct,[M-H+2Na]+,0.5,1,0,FALSE,351
+S2,215.01622,0.864,Citric_acid,main ion,[M+Na]+,0.5,2,1,FALSE,272;336
+S2,193.03428,0.864,Citric_acid,[M+H]+,[M+H]+,0.5,1,0,FALSE,313
+S2,210.06083,0.864,Citric_acid,adduct,[M+NH4]+,0.5,2,1,FALSE,248;319
+S2,407.04323,0.864,Citric_acid,adduct,[2M+Na]+,0.5,1,0,FALSE,269
+S2,175.02371,0.864,Citric_acid,adduct,[M-H2O+H]+,0.5,1,0,FALSE,325
+S2,139.00259,0.864,Citric_acid,adduct,[M-3H2O+H]+,0.5,1,0,FALSE,370
+S2,236.99817,0.864,Citric_acid,adduct,[M-H+2Na]+,0.5,1,0,FALSE,291
+S2,153.01824,1.151,Gallic_acid,main ion,[M-H2O+H]+,0.178,1,0,FALSE,399
+S2,171.0288,1.151,Gallic_acid,[M+H]+,[M+H]+,0.5,2,1,FALSE,369;506
+S2,153.01824,1.506,Gallic_acid,secondary peak,[M-H2O+H]+,0.178,0,0,TRUE,""
+S2,166.08625,1.633,Phenylalanine,main ion,[M+H]+,0.5,1,0,FALSE,547
+S2,188.0682,1.633,Phenylalanine,adduct,[M+Na]+,0.5,1,0,FALSE,557
+S2,210.05014,1.633,Phenylalanine,adduct,[M-H+2Na]+,0.5,1,0,FALSE,562
+S2,148.07569,1.633,Phenylalanine,adduct,[M-H2O+H]+,0.5,0,0,FALSE,""
+S2,331.16523,1.633,Phenylalanine,adduct,[2M+H]+,0.5,0,0,FALSE,""
+S1,205.09715,2.858,L_Tryptophan,main ion,[M+H]+,0.5,2,1,FALSE,666;710
+S1,227.0791,2.858,L_Tryptophan,adduct,[M+Na]+,0.5,2,1,FALSE,661;699
+S1,409.18703,2.858,L_Tryptophan,adduct,[2M+H]+,0.5,1,0,FALSE,670
+S1,249.06104,2.858,L_Tryptophan,adduct,[M-H+2Na]+,0.5,2,1,FALSE,645;681
+S2,195.08765,5.225,Caffeine,main ion,[M+H]+,0.5,2,1,FALSE,1179;1265
+S2,123.04539,5.225,Caffeine,adduct,[M-4H2O+H]+,0.5,0,0,FALSE,""
+S1,147.04406,5.809,p_coumaric_acid;3_Coumaric_acid,main ion;secondary peak,[M-H2O+H]+,0.116,1,0,FALSE,1555
+S1,165.05462,5.807,p_coumaric_acid,[M+H]+,[M+H]+,0.117,1,0,FALSE,1568
+S1,164.0468,5.807,p_coumaric_acid,adduct,[M-e]+,0.5,0,0,FALSE,""
+S1,147.04406,6.0405,p_coumaric_acid;3_Coumaric_acid,secondary peak;main ion,[M-H2O+H]+,0.116,1,0,FALSE,1701
+S1,147.04406,6.392,p_coumaric_acid;3_Coumaric_acid,secondary peak,[M-H2O+H]+,0.093,1,0,FALSE,1998
+S1,147.04406,6.578,p_coumaric_acid;3_Coumaric_acid,secondary peak,[M-H2O+H]+,0.093,2,1,FALSE,2141;2216
+S2,179.03388,5.916,Dihydroxycoumarin,main ion,[M+H]+,0.276,1,0,FALSE,1640
+S2,379.04244,5.916,Dihydroxycoumarin,adduct,[2M+Na]+,0.5,2,1,FALSE,1602;1813
+S2,357.06049,5.916,Dihydroxycoumarin,adduct,[2M+H]+,0.5,0,0,FALSE,""
+S2,179.03388,5.218,Dihydroxycoumarin,secondary peak,[M+H]+,0.349,1,0,FALSE,1150
+S2,179.03388,6.468,Dihydroxycoumarin,secondary peak,[M+H]+,0.276,1,0,FALSE,1997
+S1,165.05462,6.041,3_Coumaric_acid,[M+H]+,[M+H]+,0.117,1,0,FALSE,1712
+S2,369.13086,6.34,Gibberellic_acid,main ion,[M+Na]+,0.214,1,0,FALSE,1947
+S2,347.14892,6.34,Gibberellic_acid,[M+H]+,[M+H]+,0.5,1,0,FALSE,1916
+S2,329.13835,6.34,Gibberellic_acid,adduct,[M-H2O+H]+,0.5,2,1,FALSE,1620;1929
+S2,715.2725,6.34,Gibberellic_acid,adduct,[2M+Na]+,0.5,2,1,FALSE,1857;1961
+S2,364.17546,6.34,Gibberellic_acid,adduct,[M+NH4]+,0.5,2,1,FALSE,1865;2044
+S2,351.12029,6.34,Gibberellic_acid,adduct,[M-H2O+Na]+,0.5,0,0,FALSE,""
+S2,369.13086,5.526,Gibberellic_acid,secondary peak,[M+Na]+,0.193,2,1,FALSE,1352;1476
+S2,369.13086,5.912,Gibberellic_acid,secondary peak,[M+Na]+,0.193,0,0,TRUE,""
+S2,369.13086,6.767,Gibberellic_acid,secondary peak,[M+Na]+,0.111,1,0,FALSE,2273
+S2,369.13086,6.99,Gibberellic_acid,secondary peak,[M+Na]+,0.111,1,0,FALSE,2416
+S1,176.0706,6.595,Indole_3_acetic_acid,main ion,[M+H]+,0.424,2,1,FALSE,2063;2162
+S1,198.05255,6.595,Indole_3_acetic_acid,adduct,[M+Na]+,0.5,1,0,FALSE,2164
+S1,351.13393,6.595,Indole_3_acetic_acid,adduct,[2M+H]+,0.5,2,1,FALSE,2165;2202
+S1,220.03449,6.595,Indole_3_acetic_acid,adduct,[M-H+2Na]+,0.5,2,1,FALSE,2122;2172
+S1,175.06278,6.595,Indole_3_acetic_acid,adduct,[M-e]+,0.5,0,0,FALSE,""
+S1,176.0706,7.443,Indole_3_acetic_acid,secondary peak,[M+H]+,0.424,1,0,FALSE,3032
+S2,139.03897,6.742,Salicylic_acid,main ion,[M+H]+,0.078,1,0,FALSE,2255
+S2,121.02841,6.742,Salicylic_acid,adduct,[M-H2O+H]+,0.5,1,0,FALSE,2246
+S2,139.03897,6.898,Salicylic_acid,secondary peak,[M+H]+,0.075,0,0,TRUE,""
+S2,139.03897,7.047,Salicylic_acid,secondary peak,[M+H]+,0.075,0,0,FALSE,""
+S2,139.03897,7.538,Salicylic_acid,secondary peak,[M+H]+,0.246,1,0,FALSE,2810
+S1,219.10157,7.033,Lariciresinol,main ion,[M-C7H10O3+H]+,0.27,1,0,FALSE,2552
+S1,361.16456,7.033,Lariciresinol,[M+H]+,[M+H]+,0.5,0,0,FALSE,""
+S1,219.10157,6.493,Lariciresinol,secondary peak,[M-C7H10O3+H]+,0.27,2,1,FALSE,2094;2248
+S2,383.07374,7.059,Rosmarinic_acid,main ion,[M+Na]+,0.079,1,0,FALSE,2581
+S2,361.09179,7.059,Rosmarinic_acid,[M+H]+,[M+H]+,0.5,4,3,FALSE,2356;2451;2573;2906
+S2,743.15826,7.059,Rosmarinic_acid,adduct,[2M+Na]+,0.5,3,2,FALSE,2384;2592;2897
+S2,343.08123,7.059,Rosmarinic_acid,adduct,[M-H2O+H]+,0.5,1,0,FALSE,2554
+S2,181.04953,7.059,Rosmarinic_acid,adduct,[M+2H]2+,0.5,3,2,FALSE,2358;2453;2591
+S2,399.04768,7.059,Rosmarinic_acid,adduct,[M+K]+,0.5,3,2,FALSE,2422;2570;2896
+S2,378.11834,7.059,Rosmarinic_acid,adduct,[M+NH4]+,0.5,2,1,FALSE,2371;2444
+S2,415.01108,7.059,Rosmarinic_acid,adduct,[M-H+Fe]+,0.5,1,0,FALSE,2424
+S2,383.07374,6.291,Rosmarinic_acid,secondary peak,[M+Na]+,0.305,0,0,FALSE,""
+S2,383.07374,6.901,Rosmarinic_acid,secondary peak,[M+Na]+,0.079,2,1,FALSE,2352;2433
+S1,177.05462,7.23,7_Methoxycoumarin,main ion,[M+H]+,0.5,2,1,FALSE,2664;2675
+S1,375.08391,7.23,7_Methoxycoumarin,adduct,[2M+Na]+,0.5,0,0,FALSE,""
+S2,287.12538,7.599,Abscisic_acid,main ion,[M+Na]+,0.5,2,1,FALSE,2657;2996
+S2,265.14344,7.599,Abscisic_acid,[M+H]+,[M+H]+,0.5,3,2,FALSE,2670;2958;3189
+S2,247.13287,7.599,Abscisic_acid,adduct,[M-H2O+H]+,0.5,2,1,FALSE,2656;2994
+S2,529.2796,7.599,Abscisic_acid,adduct,[2M+H]+,0.5,1,0,FALSE,3022
+S2,551.26154,7.599,Abscisic_acid,adduct,[2M+Na]+,0.5,1,0,FALSE,3005
+S2,511.26903,7.599,Abscisic_acid,adduct,[2M-H2O+H]+,0.5,0,0,FALSE,""
+S2,211.11174,7.599,Abscisic_acid,adduct,[M-3H2O+H]+,0.5,1,0,FALSE,2995
+S2,282.16998,7.599,Abscisic_acid,adduct,[M+NH4]+,0.5,1,0,FALSE,3158
+S1,269.08083,8.736,Formononetin,main ion,[M+H]+,0.5,1,0,FALSE,3926
+S1,291.06278,8.736,Formononetin,adduct,[M+Na]+,0.5,1,0,FALSE,3925
+S1,559.13634,8.736,Formononetin,adduct,[2M+Na]+,0.5,1,0,FALSE,3930
+S2,286.14377,9.518,Piperine,main ion,[M+H]+,0.5,1,0,FALSE,4423
+S2,571.28026,9.518,Piperine,adduct,[2M+H]+,0.5,2,1,FALSE,4354;4468
+S2,593.26221,9.518,Piperine,adduct,[2M+Na]+,0.5,2,1,FALSE,4399;4445
+S2,308.12571,9.518,Piperine,adduct,[M+Na]+,0.5,1,0,FALSE,4426
+S2,878.3987,9.518,Piperine,adduct,[3M+Na]+,0.5,0,0,FALSE,""
+S1,271.0601,10.526,Emodin,main ion,[M+H]+,0.5,1,0,FALSE,5135
+S2,205.19508,11.169,Nerolidol,main ion,[M-H2O+H]+,0.5,1,0,FALSE,5622
+S2,223.20564,11.169,Nerolidol,[M+H]+,[M+H]+,0.5,1,0,FALSE,5642
+S2,427.39344,11.169,Nerolidol,adduct,[2M-H2O+H]+,0.5,2,1,FALSE,5536;5636
+S2,245.18759,11.169,Nerolidol,adduct,[M+Na]+,0.5,1,0,FALSE,5619

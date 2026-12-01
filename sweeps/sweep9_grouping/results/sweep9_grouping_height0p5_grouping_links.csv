@@ -1,0 +1,64 @@
+compound,ion,in_library,gate,main_row,ion_row,co_detected,rt_gap,height_r,direct_edge,same_corr_group,same_iin,iin_label,label_correct
+Raffinose,[M+H]+,TRUE,1 no row,,,,,,,,,,
+Raffinose,[M+K]+,TRUE,linked,208,199,20,0,0.751,FALSE,TRUE,FALSE,"",FALSE
+Raffinose,[M-H2O+H]+,TRUE,1 no row,,,,,,,,,,
+Raffinose,[M+Ca]2+,TRUE,linked,208,206,39,0,0.747,TRUE,TRUE,FALSE,"",FALSE
+Raffinose,[M+NH4]+,TRUE,linked,208,212,29,0,0.652,FALSE,TRUE,FALSE,"",FALSE
+Raffinose,[2M+Na]+,TRUE,1 no row,,,,,,,,,,
+Methionine,[M+Na]+,TRUE,linked,263,262,1,0,,TRUE,TRUE,TRUE,[M+Na]+,TRUE
+Methionine,[M-H+2Na]+,TRUE,1 no row,,,,,,,,,,
+Citric_acid,[M+H]+,TRUE,linked,336,313,31,0.025,0.382,FALSE,TRUE,FALSE,[M+H]+,FALSE
+Citric_acid,[M+NH4]+,TRUE,linked,336,248,39,0.025,0.453,FALSE,TRUE,FALSE,[M+NH4]+,FALSE
+Citric_acid,[2M+Na]+,TRUE,3 co-detection,336,269,1,0,,FALSE,FALSE,FALSE,"",FALSE
+Citric_acid,[M-H2O+H]+,TRUE,linked,336,325,23,0.013,0.551,FALSE,TRUE,FALSE,[M-H2O+H]+,FALSE
+Citric_acid,[M-3H2O+H]+,FALSE,1 no row,,,,,,,,,,
+Citric_acid,[M-H+2Na]+,TRUE,2 RT,336,291,31,0.092,0.893,FALSE,FALSE,FALSE,"",FALSE
+Gallic_acid,[M+H]+,TRUE,4 height corr,399,369,4,0,0.366,FALSE,FALSE,FALSE,"",FALSE
+Phenylalanine,[M+Na]+,TRUE,linked,547,557,47,0.012,0.904,TRUE,TRUE,FALSE,[M+H]+,FALSE
+Phenylalanine,[M-H+2Na]+,TRUE,linked,547,562,22,0.005,0.979,FALSE,TRUE,FALSE,[M+Na]+,FALSE
+Phenylalanine,[M-H2O+H]+,TRUE,1 no row,,,,,,,,,,
+Phenylalanine,[2M+H]+,TRUE,1 no row,,,,,,,,,,
+L_Tryptophan,[M+Na]+,TRUE,linked,666,661,58,0.003,0.868,TRUE,TRUE,TRUE,[M+Na]+,TRUE
+L_Tryptophan,[2M+H]+,TRUE,linked,666,670,5,0,0.278,TRUE,TRUE,TRUE,[2M+H]+,TRUE
+L_Tryptophan,[M-H+2Na]+,TRUE,5 shape (inferred),666,645,17,0.009,0.881,FALSE,FALSE,FALSE,"",FALSE
+Caffeine,[M-4H2O+H]+,FALSE,1 no row,,,,,,,,,,
+p_coumaric_acid,[M+H]+,TRUE,linked,1555,1568,73,0,0.992,TRUE,TRUE,FALSE,"",FALSE
+p_coumaric_acid,[M-e]+,TRUE,1 no row,,,,,,,,,,
+Dihydroxycoumarin,[2M+Na]+,TRUE,linked,1640,1602,22,0,0.886,TRUE,TRUE,FALSE,"",FALSE
+Dihydroxycoumarin,[2M+H]+,TRUE,1 no row,,,,,,,,,,
+3_Coumaric_acid,[M+H]+,TRUE,linked,1701,1712,22,0,0.949,TRUE,TRUE,FALSE,"",FALSE
+Gibberellic_acid,[M+H]+,TRUE,linked,1947,1916,4,0.005,-0.18,TRUE,TRUE,FALSE,[M-H2O+H]+,FALSE
+Gibberellic_acid,[M-H2O+H]+,TRUE,linked,1947,1929,97,0,0.944,TRUE,TRUE,FALSE,"",FALSE
+Gibberellic_acid,[2M+Na]+,TRUE,linked,1947,1857,47,0,0.691,TRUE,TRUE,FALSE,"",FALSE
+Gibberellic_acid,[M+NH4]+,TRUE,linked,1947,1865,90,0,0.567,FALSE,TRUE,FALSE,"",FALSE
+Gibberellic_acid,[M-H2O+Na]+,TRUE,1 no row,,,,,,,,,,
+Indole_3_acetic_acid,[M+Na]+,TRUE,linked,2162,2164,83,0,0.855,TRUE,TRUE,TRUE,[M+Na]+,TRUE
+Indole_3_acetic_acid,[2M+H]+,TRUE,2 RT,2162,2202,61,0.1,0.584,FALSE,FALSE,FALSE,"",FALSE
+Indole_3_acetic_acid,[M-H+2Na]+,TRUE,linked,2162,2122,48,0,0.871,TRUE,TRUE,FALSE,"",FALSE
+Indole_3_acetic_acid,[M-e]+,TRUE,1 no row,,,,,,,,,,
+Salicylic_acid,[M-H2O+H]+,TRUE,linked,2255,2246,21,0,0.993,TRUE,TRUE,FALSE,"",FALSE
+Lariciresinol,[M+H]+,TRUE,1 no row,,,,,,,,,,
+Rosmarinic_acid,[M+H]+,TRUE,linked,2581,2573,47,0,0.578,TRUE,TRUE,FALSE,"",FALSE
+Rosmarinic_acid,[2M+Na]+,TRUE,linked,2581,2592,46,0,0.871,TRUE,TRUE,FALSE,"",FALSE
+Rosmarinic_acid,[M-H2O+H]+,TRUE,linked,2581,2554,5,0.012,0.227,FALSE,TRUE,FALSE,"",FALSE
+Rosmarinic_acid,[M+2H]2+,TRUE,linked,2581,2591,53,0,0.473,TRUE,TRUE,FALSE,"",FALSE
+Rosmarinic_acid,[M+K]+,TRUE,linked,2581,2570,44,0,0.689,TRUE,TRUE,FALSE,"",FALSE
+Rosmarinic_acid,[M+NH4]+,TRUE,1 no row,,,,,,,,,,
+Rosmarinic_acid,[M-H+Fe]+,FALSE,1 no row,,,,,,,,,,
+7_Methoxycoumarin,[2M+Na]+,TRUE,1 no row,,,,,,,,,,
+Abscisic_acid,[M+H]+,TRUE,linked,2996,2958,83,0,0.657,TRUE,TRUE,FALSE,"",FALSE
+Abscisic_acid,[M-H2O+H]+,TRUE,linked,2996,2994,101,0,0.918,TRUE,TRUE,FALSE,"",FALSE
+Abscisic_acid,[2M+H]+,TRUE,linked,2996,3022,32,0,0.482,TRUE,TRUE,FALSE,[M+H]+,FALSE
+Abscisic_acid,[2M+Na]+,TRUE,linked,2996,3005,67,0,0.906,TRUE,TRUE,FALSE,[M+Na]+,FALSE
+Abscisic_acid,[2M-H2O+H]+,TRUE,1 no row,,,,,,,,,,
+Abscisic_acid,[M-3H2O+H]+,FALSE,linked,2996,2995,19,0,0.875,TRUE,TRUE,FALSE,"",FALSE
+Abscisic_acid,[M+NH4]+,TRUE,1 no row,,,,,,,,,,
+Formononetin,[M+Na]+,TRUE,linked,3926,3925,101,0,0.946,TRUE,TRUE,FALSE,"",FALSE
+Formononetin,[2M+Na]+,TRUE,linked,3926,3930,78,0,0.974,TRUE,TRUE,FALSE,"",FALSE
+Piperine,[2M+H]+,TRUE,linked,4423,4468,65,0.012,0.823,TRUE,TRUE,FALSE,[M+H]+,FALSE
+Piperine,[2M+Na]+,TRUE,linked,4423,4399,80,0,0.927,TRUE,TRUE,FALSE,[M+Na]+,FALSE
+Piperine,[M+Na]+,TRUE,linked,4423,4426,100,0,0.871,TRUE,TRUE,FALSE,"",FALSE
+Piperine,[3M+Na]+,TRUE,1 no row,,,,,,,,,,
+Nerolidol,[M+H]+,TRUE,linked,5622,5642,34,0,0.986,TRUE,TRUE,FALSE,"",FALSE
+Nerolidol,[2M-H2O+H]+,TRUE,linked,5622,5536,41,0,0.941,TRUE,TRUE,FALSE,"",FALSE
+Nerolidol,[M+Na]+,TRUE,3 co-detection,5622,5619,1,0.025,,FALSE,FALSE,FALSE,"",FALSE
